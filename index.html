@@ -1,0 +1,1621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>National Movement Front — Reviving the Legacy of India's Freedom Movement</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Mulish:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --ink:       #140E05;
+  --ink-mid:   #3D3222;
+  --ink-light: #6E5F48;
+  --ink-pale:  #A89880;
+  --cream:     #FAF6EE;
+  --cream-mid: #F2EAD8;
+  --cream-dark:#E6D9C2;
+  --saffron:   #D4560A;
+  --saffron-h: #E8702A;
+  --saffron-p: #FDF0E8;
+  --green:     #1C5C30;
+  --green-h:   #247A3E;
+  --green-p:   #EBF4EE;
+  --navy:      #0C1E40;
+  --navy-mid:  #163260;
+  --navy-p:    #E8EDF5;
+  --gold:      #B8851E;
+  --gold-p:    #FBF3E2;
+  --white:     #FFFFFF;
+  --border:    #DDD4C0;
+  --border-l:  #EDE6D8;
+  --r-sm: 6px; --r-md: 12px; --r-lg: 20px; --r-xl: 28px;
+  --shadow-s: 0 2px 8px rgba(20,14,5,0.08);
+  --shadow-m: 0 6px 24px rgba(20,14,5,0.10);
+  --shadow-l: 0 16px 56px rgba(20,14,5,0.14);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Mulish',sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;}
+a{text-decoration:none;color:inherit;}
+button{cursor:pointer;font-family:inherit;}
+input,select,textarea{font-family:inherit;}
+.devanagari{font-family:'Noto Sans Devanagari',serif;}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:700;line-height:1.15;}
+h1{font-size:clamp(2.4rem,5vw,4rem);}
+h2{font-size:clamp(1.8rem,3.5vw,2.7rem);}
+h3{font-size:clamp(1.1rem,2vw,1.45rem);}
+p{line-height:1.75;color:var(--ink-mid);}
+strong{font-weight:700;color:var(--ink);}
+.container{max-width:1180px;margin:0 auto;padding:0 1.5rem;}
+.container-sm{max-width:760px;margin:0 auto;padding:0 1.5rem;}
+.section{padding:5.5rem 1.5rem;}
+.section-sm{padding:3.5rem 1.5rem;}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;}
+.mt-1{margin-top:.75rem;}.mt-2{margin-top:1.5rem;}.mt-3{margin-top:2.5rem;}
+.mb-1{margin-bottom:.75rem;}.mb-2{margin-bottom:1.5rem;}
+.text-center{text-align:center;}
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.75rem 1.75rem;border-radius:var(--r-sm);font-weight:700;font-size:.875rem;letter-spacing:.03em;border:2px solid transparent;transition:all .22s ease;white-space:nowrap;}
+.btn-primary{background:var(--saffron);color:#fff;border-color:var(--saffron);}
+.btn-primary:hover{background:var(--saffron-h);transform:translateY(-1px);box-shadow:0 6px 20px rgba(212,86,10,.3);}
+.btn-green{background:var(--green);color:#fff;border-color:var(--green);}
+.btn-green:hover{background:var(--green-h);transform:translateY(-1px);}
+.btn-navy{background:var(--navy);color:#fff;border-color:var(--navy);}
+.btn-navy:hover{background:var(--navy-mid);transform:translateY(-1px);}
+.btn-outline{background:transparent;color:var(--ink);border-color:var(--border);}
+.btn-outline:hover{border-color:var(--saffron);color:var(--saffron);}
+.btn-outline-w{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-outline-w:hover{background:rgba(255,255,255,.1);border-color:#fff;}
+.btn-lg{padding:1rem 2.5rem;font-size:1rem;}
+.btn-sm{padding:.5rem 1.2rem;font-size:.8rem;}
+.btn-block{width:100%;}
+/* LABELS */
+.label{display:inline-block;padding:.3rem .9rem;border-radius:2px;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;}
+.label-saffron{background:var(--saffron-p);color:var(--saffron);}
+.label-green{background:var(--green-p);color:var(--green);}
+.label-navy{background:var(--navy-p);color:var(--navy);}
+.label-gold{background:var(--gold-p);color:var(--gold);}
+.label-ink{background:var(--cream-dark);color:var(--ink-mid);}
+/* DIVIDER */
+.divider{width:56px;height:3px;background:var(--saffron);border-radius:2px;margin:1.25rem 0;}
+.divider-center{margin:1.25rem auto;}
+.tricolor{display:flex;height:3px;border-radius:2px;overflow:hidden;}
+.tricolor span:nth-child(1){flex:1;background:var(--saffron);}
+.tricolor span:nth-child(2){flex:1;background:#f5f5f5;}
+.tricolor span:nth-child(3){flex:1;background:var(--green);}
+/* CARD */
+.card{background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-lg);overflow:hidden;transition:all .25s;}
+.card:hover{box-shadow:var(--shadow-m);transform:translateY(-3px);}
+.card-body{padding:1.75rem;}
+/* SECTION HEADER */
+.sec-header{margin-bottom:3rem;}
+.sec-header.centered{text-align:center;}
+.sec-header.centered .divider{margin-left:auto;margin-right:auto;}
+.sec-subtitle{font-size:1.05rem;color:var(--ink-light);max-width:600px;margin-top:.75rem;}
+.sec-header.centered .sec-subtitle{margin-left:auto;margin-right:auto;}
+/* FORMS */
+.form-group{margin-bottom:1.2rem;}
+.form-group label{display:block;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mid);margin-bottom:.5rem;}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:.75rem 1rem;border-radius:var(--r-sm);border:1.5px solid var(--border);background:var(--cream);font-size:.9rem;color:var(--ink);outline:none;transition:border-color .2s,background .2s;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--saffron);background:var(--white);}
+.form-group textarea{min-height:110px;resize:vertical;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.form-note{font-size:.76rem;color:var(--ink-pale);margin-top:.75rem;text-align:center;}
+/* NAV */
+#navbar{position:fixed;top:0;left:0;right:0;z-index:900;background:rgba(12,30,64,.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07);transition:box-shadow .3s;}
+.nav-inner{max-width:1180px;margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;height:66px;}
+.nav-brand{display:flex;align-items:center;gap:.9rem;cursor:pointer;}
+.nav-brand-text{color:#fff;}
+.nav-brand-name{font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:700;line-height:1.2;}
+.nav-brand-hindi{font-family:'Noto Sans Devanagari',sans-serif;font-size:.62rem;color:rgba(255,255,255,.45);line-height:1;margin-top:1px;}
+.nav-links{display:flex;align-items:center;gap:.1rem;}
+.nav-link{color:rgba(255,255,255,.65);padding:.45rem .82rem;border-radius:var(--r-sm);font-size:.8rem;font-weight:600;transition:all .2s;border:none;background:none;letter-spacing:.02em;}
+.nav-link:hover,.nav-link.active{color:#fff;background:rgba(255,255,255,.1);}
+.nav-link.active{color:#FFD580;}
+.nav-cta{background:var(--saffron);color:#fff;padding:.5rem 1.3rem;border-radius:var(--r-sm);font-size:.82rem;font-weight:700;border:none;transition:all .2s;}
+.nav-cta:hover{background:var(--saffron-h);}
+.nav-mob-btn{display:none;background:none;border:none;color:#fff;font-size:1.4rem;padding:.4rem;}
+/* HERO */
+.hero{min-height:100vh;background:var(--navy);position:relative;overflow:hidden;display:flex;align-items:center;padding-top:66px;}
+.hero-bg{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 70% 60% at 65% 45%,rgba(212,86,10,.14) 0%,transparent 55%),radial-gradient(ellipse 50% 70% at 10% 90%,rgba(28,92,48,.18) 0%,transparent 55%),radial-gradient(ellipse 40% 40% at 90% 15%,rgba(184,133,30,.1) 0%,transparent 50%);}
+.hero-grain{position:absolute;inset:0;opacity:.025;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:256px;}
+.hero-wheel{position:absolute;right:-80px;top:50%;transform:translateY(-50%);width:580px;height:580px;opacity:.04;animation:wheel-spin 90s linear infinite;}
+@keyframes wheel-spin{to{transform:translateY(-50%) rotate(360deg);}}
+.hero-content{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:5rem 1.5rem;display:grid;grid-template-columns:1.1fr .9fr;gap:4.5rem;align-items:center;}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:.6rem;background:rgba(184,133,30,.15);border:1px solid rgba(184,133,30,.35);color:#FFD580;padding:.35rem 1rem;border-radius:2px;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:1.5rem;}
+.hero-eyebrow-dot{width:5px;height:5px;background:#FFD580;border-radius:50%;}
+.hero-title{color:#fff;margin-bottom:1rem;}
+.hero-title em{color:#FFAB6A;font-style:normal;display:block;}
+.hero-hindi{font-family:'Noto Sans Devanagari',sans-serif;font-size:1.1rem;color:rgba(255,255,255,.65);margin-bottom:.4rem;line-height:1.6;}
+.hero-english{font-style:italic;color:rgba(255,255,255,.5);font-size:.95rem;margin-bottom:2rem;}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;}
+.hero-panel{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.hero-stat-card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:var(--r-lg);padding:1.75rem 1.5rem;backdrop-filter:blur(8px);}
+.hero-stat-card:nth-child(1){border-top:3px solid var(--saffron);}
+.hero-stat-card:nth-child(2){border-top:3px solid #FFD580;}
+.hero-stat-card:nth-child(3){border-top:3px solid var(--green-h);}
+.hero-stat-card:nth-child(4){border-top:3px solid #90CAF9;}
+.hero-stat-num{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:700;color:#fff;line-height:1;display:block;margin-bottom:.35rem;}
+.hero-stat-label{color:rgba(255,255,255,.5);font-size:.75rem;font-weight:600;letter-spacing:.05em;}
+.hero-stat-note{color:rgba(255,255,255,.3);font-size:.68rem;margin-top:.2rem;}
+/* TICKER */
+.ticker-band{background:var(--saffron);padding:.65rem 0;overflow:hidden;}
+.ticker-track{display:flex;width:max-content;animation:ticker-move 40s linear infinite;gap:0;}
+.ticker-item{padding:0 2.5rem;color:#fff;font-size:.8rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;border-right:1px solid rgba(255,255,255,.3);}
+.ticker-item.devanagari-ticker{font-family:'Noto Sans Devanagari',sans-serif;letter-spacing:.02em;text-transform:none;font-size:.85rem;}
+@keyframes ticker-move{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+/* QUOTE BLOCK */
+.quote-block{border-left:3px solid var(--saffron);padding:1.2rem 1.5rem;background:var(--saffron-p);border-radius:0 var(--r-md) var(--r-md) 0;margin:1.5rem 0;}
+.quote-text{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-style:italic;color:var(--navy);line-height:1.65;}
+.quote-attrib{font-size:.78rem;font-weight:700;color:var(--saffron);margin-top:.6rem;letter-spacing:.06em;}
+/* PULL QUOTE DARK */
+.pull-dark{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-style:italic;line-height:1.55;color:#fff;padding-left:1.5rem;border-left:3px solid var(--saffron);}
+.pull-dark-attrib{font-size:.75rem;font-weight:700;color:#FFD580;margin-top:.6rem;letter-spacing:.06em;}
+/* PILLARS */
+.pillar-card{background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-lg);padding:2rem;position:relative;overflow:hidden;transition:all .25s;}
+.pillar-card::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--saffron);}
+.pillar-card:nth-child(2)::after{background:var(--green);}
+.pillar-card:nth-child(3)::after{background:var(--navy);}
+.pillar-card:nth-child(4)::after{background:var(--gold);}
+.pillar-card:nth-child(5)::after{background:#6B3FA0;}
+.pillar-card:nth-child(6)::after{background:#1565C0;}
+.pillar-card:hover{box-shadow:var(--shadow-m);transform:translateY(-3px);}
+.pillar-num{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:700;color:var(--cream-dark);line-height:1;margin-bottom:1rem;}
+.pillar-title{font-weight:700;font-size:1rem;margin-bottom:.5rem;color:var(--ink);}
+.pillar-hindi{font-family:'Noto Sans Devanagari',sans-serif;font-size:.78rem;color:var(--saffron);font-weight:600;margin-bottom:.4rem;}
+.pillar-desc{font-size:.86rem;color:var(--ink-light);line-height:1.65;}
+/* NETWORK DARK */
+.network-dark{background:var(--navy);}
+.net-stat-row{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:var(--r-md);padding:1rem 1.5rem;margin-bottom:.75rem;}
+.net-stat-name{color:#fff;font-weight:600;font-size:.88rem;}
+.net-stat-sub{color:rgba(255,255,255,.4);font-size:.73rem;margin-top:2px;}
+.net-stat-val{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:700;color:#FFD580;}
+/* CTA BAND */
+.cta-band{background:var(--saffron);padding:4rem 1.5rem;text-align:center;}
+.cta-band h2{color:#fff;margin-bottom:.75rem;}
+.cta-band p{color:rgba(255,255,255,.8);max-width:540px;margin:0 auto 2rem;}
+/* ABOUT HERO */
+.page-hero{background:var(--navy);padding:7rem 1.5rem 5rem;}
+.page-hero-inner{max-width:1180px;margin:0 auto;}
+.page-hero-label{color:rgba(255,255,255,.4);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:.75rem;}
+.page-hero-hindi{font-family:'Noto Sans Devanagari',sans-serif;font-size:1.1rem;color:rgba(255,255,255,.4);margin-bottom:.5rem;}
+.page-hero-title{color:#fff;}
+.page-hero-desc{color:rgba(255,255,255,.5);max-width:600px;margin-top:1rem;font-size:1rem;line-height:1.75;}
+/* IDEOLOGY VALUES */
+.val-big{background:var(--navy);border-radius:var(--r-lg);padding:2rem;position:relative;overflow:hidden;}
+.val-big::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(212,86,10,.12) 0%,transparent 60%);}
+.val-big-letter{font-family:'Noto Sans Devanagari',sans-serif;font-size:3.5rem;font-weight:700;color:rgba(255,255,255,.07);position:absolute;top:.5rem;right:1rem;line-height:1;}
+.val-big-name{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:#fff;position:relative;}
+.val-big-eng{color:#FFAB6A;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin:.3rem 0;position:relative;}
+.val-big-desc{color:rgba(255,255,255,.5);font-size:.82rem;line-height:1.6;position:relative;}
+/* PERSON CARDS */
+.person-card{background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-lg);padding:1.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.person-av{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:700;color:#fff;flex-shrink:0;background:var(--navy);}
+.person-name{font-weight:700;font-size:.9rem;margin-bottom:.15rem;}
+.person-role{font-size:.72rem;color:var(--saffron);font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.3rem;}
+.person-bio{font-size:.8rem;color:var(--ink-light);line-height:1.55;}
+/* ORG LIST */
+.org-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+.org-name-chip{background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-md);padding:.85rem 1.1rem;font-weight:600;font-size:.83rem;color:var(--ink);}
+.org-role-chip{font-size:.72rem;color:var(--ink-pale);margin-top:.2rem;}
+/* EVENTS */
+.event-card{background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-lg);overflow:hidden;transition:all .25s;margin-bottom:1.5rem;display:grid;grid-template-columns:80px 1fr;}
+.event-card:hover{box-shadow:var(--shadow-m);transform:translateY(-2px);}
+.event-date-col{background:var(--navy);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1.5rem .5rem;text-align:center;}
+.event-day{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:#fff;line-height:1;}
+.event-month{font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#FFD580;margin-top:.2rem;}
+.event-body{padding:1.5rem;}
+.event-title{font-weight:700;font-size:1rem;margin-bottom:.4rem;}
+.event-desc{font-size:.84rem;color:var(--ink-light);line-height:1.6;margin-bottom:1rem;}
+.event-footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;}
+.event-loc{font-size:.75rem;color:var(--ink-pale);font-weight:600;}
+/* SIDEBAR */
+.sidebar-box{background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-lg);padding:1.75rem;margin-bottom:1.5rem;}
+.sidebar-title{font-weight:700;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-mid);margin-bottom:1.2rem;padding-bottom:.75rem;border-bottom:1px solid var(--border-l);}
+.category-tag{display:inline-block;margin:.25rem;padding:.3rem .8rem;border-radius:2px;border:1.5px solid var(--border);font-size:.78rem;font-weight:600;cursor:pointer;transition:all .2s;}
+.category-tag:hover,.category-tag.active{border-color:var(--saffron);color:var(--saffron);background:var(--saffron-p);}
+/* LIBRARY */
+.lib-tabs{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:2rem;}
+.lib-tab{padding:.55rem 1.4rem;border-radius:2px;font-size:.82rem;font-weight:700;border:1.5px solid var(--border);background:var(--white);color:var(--ink-mid);cursor:pointer;transition:all .2s;letter-spacing:.04em;}
+.lib-tab.active{background:var(--navy);color:#fff;border-color:var(--navy);}
+.lib-tab:hover:not(.active){border-color:var(--navy);color:var(--navy);}
+.lib-panel{display:none;}
+.lib-panel.active{display:block;}
+.lib-card-img{height:130px;display:flex;align-items:center;justify-content:center;}
+.lib-card-img svg{width:52px;height:52px;opacity:.6;}
+.lib-thumb-orange{background:linear-gradient(135deg,#FFF0E6,#FDDCBF);}
+.lib-thumb-green{background:linear-gradient(135deg,#EBF4EE,#C8E6C9);}
+.lib-thumb-blue{background:linear-gradient(135deg,#E8EDF5,#BBDEFB);}
+.lib-thumb-gold{background:linear-gradient(135deg,#FBF3E2,#FFE082);}
+.lib-thumb-ink{background:linear-gradient(135deg,#F2EAD8,#DDD4C0);}
+.lib-card-tag{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--saffron);margin-bottom:.4rem;}
+.lib-card-title{font-weight:700;font-size:.9rem;line-height:1.4;margin-bottom:.5rem;}
+.lib-card-meta{font-size:.73rem;color:var(--ink-pale);}
+.lib-search{padding:.7rem 1rem .7rem 2.75rem;border:1.5px solid var(--border);border-radius:var(--r-sm);font-size:.875rem;outline:none;transition:border-color .2s;background:var(--white);min-width:280px;}
+.lib-search:focus{border-color:var(--navy);}
+.lib-toolbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1.75rem;}
+.lib-search-wrap{position:relative;}
+.lib-search-icon{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);pointer-events:none;}
+/* VIDEO */
+.video-card{background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-lg);overflow:hidden;transition:all .25s;}
+.video-card:hover{box-shadow:var(--shadow-m);transform:translateY(-3px);}
+.video-thumb{height:160px;background:var(--navy);position:relative;display:flex;align-items:center;justify-content:center;cursor:pointer;}
+.video-play{width:54px;height:54px;border-radius:50%;background:rgba(212,86,10,.9);display:flex;align-items:center;justify-content:center;transition:all .2s;}
+.video-play:hover{background:var(--saffron);transform:scale(1.1);}
+.video-play svg{width:20px;height:20px;fill:#fff;margin-left:3px;}
+.video-duration{position:absolute;bottom:.75rem;right:.75rem;background:rgba(0,0,0,.7);color:#fff;font-size:.72rem;font-weight:700;padding:.2rem .5rem;border-radius:3px;}
+.video-body{padding:1.25rem;}
+.video-label{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--saffron);margin-bottom:.4rem;}
+.video-title{font-weight:700;font-size:.88rem;line-height:1.4;margin-bottom:.4rem;}
+.video-meta{font-size:.72rem;color:var(--ink-pale);}
+/* BLOG */
+.blog-layout{display:grid;grid-template-columns:1fr 320px;gap:3rem;align-items:start;}
+.blog-featured{background:var(--navy);border-radius:var(--r-xl);overflow:hidden;margin-bottom:2rem;cursor:pointer;transition:all .25s;}
+.blog-featured:hover{transform:translateY(-3px);box-shadow:var(--shadow-l);}
+.blog-featured-img{height:260px;background:linear-gradient(135deg,var(--navy-mid),#1E3A6E);display:flex;align-items:flex-end;padding:2rem;position:relative;}
+.blog-feat-bg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans Devanagari',sans-serif;font-size:12rem;font-weight:700;color:rgba(255,255,255,.04);line-height:1;user-select:none;}
+.blog-featured-body{padding:2rem;}
+.blog-featured-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:#fff;line-height:1.3;margin-bottom:.75rem;}
+.blog-featured-excerpt{color:rgba(255,255,255,.55);font-size:.88rem;line-height:1.7;margin-bottom:1.25rem;}
+.blog-meta{display:flex;gap:1.5rem;font-size:.73rem;font-weight:600;}
+.blog-card{background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-lg);overflow:hidden;cursor:pointer;transition:all .25s;margin-bottom:1.5rem;display:grid;grid-template-columns:100px 1fr;}
+.blog-card:hover{box-shadow:var(--shadow-m);transform:translateY(-2px);}
+.blog-card-img{background:linear-gradient(135deg,var(--cream-mid),var(--cream-dark));display:flex;align-items:center;justify-content:center;min-height:110px;}
+.blog-card-img svg{width:36px;height:36px;opacity:.4;}
+.blog-card-body{padding:1.25rem;}
+.blog-card-title{font-weight:700;font-size:.9rem;line-height:1.4;margin-bottom:.4rem;}
+.blog-card-excerpt{font-size:.8rem;color:var(--ink-light);line-height:1.55;margin-bottom:.75rem;}
+.blog-meta-sm{font-size:.71rem;color:var(--ink-pale);font-weight:600;}
+.back-link{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;color:var(--saffron);margin-bottom:2rem;cursor:pointer;transition:opacity .2s;}
+.back-link:hover{opacity:.75;}
+.article-title{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:700;line-height:1.2;margin-bottom:1rem;}
+.article-body p{margin-bottom:1.5rem;}
+.article-body h3{margin:2rem 0 1rem;}
+.article-body blockquote{border-left:3px solid var(--saffron);padding:1rem 1.5rem;margin:2rem 0;background:var(--saffron-p);border-radius:0 var(--r-md) var(--r-md) 0;}
+.article-body blockquote p{color:var(--ink);font-style:italic;font-size:1.05rem;margin:0;}
+/* DONATE */
+.donate-layout{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;}
+.donate-use-item{display:flex;gap:1rem;padding:1rem;background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-md);margin-bottom:1rem;}
+.donate-use-bar{width:4px;border-radius:2px;flex-shrink:0;background:var(--saffron);}
+.donate-use-item:nth-child(2) .donate-use-bar{background:var(--green);}
+.donate-use-item:nth-child(3) .donate-use-bar{background:var(--navy);}
+.donate-use-item:nth-child(4) .donate-use-bar{background:var(--gold);}
+.donate-use-pct{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--saffron);}
+.donate-use-item:nth-child(2) .donate-use-pct{color:var(--green);}
+.donate-use-item:nth-child(3) .donate-use-pct{color:var(--navy);}
+.donate-use-item:nth-child(4) .donate-use-pct{color:var(--gold);}
+.donate-form{background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-xl);padding:2.5rem;box-shadow:var(--shadow-s);}
+.amount-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-bottom:1.2rem;}
+.amount-btn{padding:.85rem;border-radius:var(--r-sm);border:1.5px solid var(--border);background:var(--cream);font-weight:700;font-size:.92rem;cursor:pointer;transition:all .2s;text-align:center;}
+.amount-btn:hover,.amount-btn.selected{background:var(--navy);color:#fff;border-color:var(--navy);}
+.amount-btn.popular{position:relative;}
+.amount-btn.popular::after{content:'Popular';position:absolute;top:-10px;right:8px;font-size:.6rem;font-weight:700;background:var(--saffron);color:#fff;padding:.15rem .5rem;border-radius:2px;}
+.pay-method{flex:1;min-width:80px;padding:.65rem;border-radius:var(--r-sm);border:1.5px solid var(--border);background:var(--cream);font-size:.75rem;font-weight:700;text-align:center;cursor:pointer;transition:all .2s;}
+.pay-method:hover,.pay-method.active{border-color:var(--saffron);color:var(--saffron);background:var(--saffron-p);}
+/* JOIN */
+.join-step{display:flex;gap:1.2rem;margin-bottom:1.5rem;}
+.step-circle{width:36px;height:36px;border-radius:50%;background:var(--saffron);color:#fff;font-weight:700;font-size:.85rem;flex-shrink:0;display:flex;align-items:center;justify-content:center;margin-top:2px;}
+.step-title{font-weight:700;font-size:.92rem;margin-bottom:.25rem;}
+.step-desc{font-size:.83rem;color:var(--ink-light);line-height:1.55;}
+.skill-chip{padding:.35rem .9rem;border-radius:2px;border:1.5px solid var(--border);font-size:.78rem;font-weight:600;cursor:pointer;transition:all .2s;background:var(--cream);display:inline-block;margin:.25rem;}
+.skill-chip.active,.skill-chip:hover{border-color:var(--saffron);color:var(--saffron);background:var(--saffron-p);}
+.vol-id-box{background:var(--green-p);border:1px solid var(--green);border-radius:var(--r-md);padding:1rem;margin:1.5rem 0;font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--green);letter-spacing:.06em;}
+/* PREAMBLE */
+.preamble-section{background:var(--navy);padding:6rem 1.5rem;}
+.preamble-box{max-width:820px;margin:3rem auto 0;background:rgba(255,255,255,.04);border:1px solid rgba(184,133,30,.25);border-radius:var(--r-xl);padding:3.5rem;}
+.preamble-opener{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:700;color:rgba(184,133,30,.3);line-height:1;margin-bottom:1.5rem;}
+.preamble-text{font-family:'Cormorant Garamond',serif;font-size:1.12rem;font-style:italic;color:rgba(255,255,255,.75);line-height:2.1;}
+.preamble-text strong{color:#FFD580;font-style:normal;}
+/* TESTIMONIALS */
+.testi-card{background:var(--cream);border:1px solid var(--border-l);border-radius:var(--r-lg);padding:2rem;}
+.testi-open{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:700;color:var(--saffron);line-height:1;margin-bottom:.75rem;}
+.testi-text{font-style:italic;font-size:.9rem;color:var(--ink-mid);line-height:1.75;margin-bottom:1.5rem;}
+.testi-av{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:700;color:#fff;flex-shrink:0;}
+/* NEWSLETTER */
+.newsletter-band{background:var(--cream-mid);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:4rem 1.5rem;}
+.newsletter-form{display:flex;gap:.75rem;max-width:480px;margin:0 auto;flex-wrap:wrap;}
+.newsletter-form input{flex:1;padding:.8rem 1.1rem;border-radius:var(--r-sm);border:1.5px solid var(--border);background:var(--white);font-size:.9rem;outline:none;min-width:200px;transition:border-color .2s;}
+.newsletter-form input:focus{border-color:var(--saffron);}
+.newsletter-success{color:var(--green);font-weight:700;font-size:.9rem;margin-top:1rem;display:none;}
+/* MODAL */
+.modal-bg{display:none;position:fixed;inset:0;z-index:1000;background:rgba(20,14,5,.65);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:1.5rem;}
+.modal-bg.open{display:flex;}
+.modal-box{background:var(--white);border-radius:var(--r-xl);padding:2.5rem;max-width:540px;width:100%;max-height:90vh;overflow-y:auto;position:relative;box-shadow:var(--shadow-l);}
+.modal-close{position:absolute;top:1.25rem;right:1.25rem;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--border);background:var(--cream);color:var(--ink-mid);font-size:1.1rem;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s;}
+.modal-close:hover{background:var(--cream-dark);}
+.modal-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;margin-bottom:.25rem;}
+.modal-sub{font-size:.83rem;color:var(--ink-light);margin-bottom:1.75rem;}
+/* FOOTER */
+footer{background:var(--ink);color:rgba(255,255,255,.55);padding:5rem 1.5rem 2.5rem;}
+.footer-inner{max-width:1180px;margin:0 auto;}
+.footer-grid{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:3rem;}
+.footer-brand-name{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:#fff;margin-bottom:.2rem;}
+.footer-brand-hindi{font-family:'Noto Sans Devanagari',sans-serif;font-size:.75rem;color:rgba(255,255,255,.3);margin-bottom:.75rem;}
+.footer-desc{font-size:.82rem;line-height:1.75;margin-bottom:1.5rem;}
+.footer-email{color:#FFAB6A;font-size:.84rem;font-weight:600;}
+.footer-col-label{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:1rem;}
+.footer-nav{display:flex;flex-direction:column;gap:.6rem;}
+.footer-nav a{font-size:.83rem;color:rgba(255,255,255,.5);transition:color .2s;cursor:pointer;}
+.footer-nav a:hover{color:#fff;}
+.footer-social{display:flex;gap:.75rem;margin-top:1rem;}
+.footer-social a{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;color:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.1);padding:.4rem .85rem;border-radius:2px;transition:all .2s;}
+.footer-social a:hover{color:#fff;border-color:rgba(255,255,255,.3);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:4rem;padding-top:2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.footer-copy{font-size:.77rem;}
+/* PAGE VISIBILITY */
+.page{display:none;}
+.page.active{display:block;}
+/* SWADHIN */
+.swadhin-section-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem;}
+.swadhin-sec{background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-md);padding:1.2rem;}
+.swadhin-sec-hindi{font-family:'Noto Sans Devanagari',sans-serif;font-size:.95rem;font-weight:700;color:var(--navy);margin-bottom:.25rem;}
+.swadhin-sec-eng{font-size:.72rem;color:var(--ink-pale);font-weight:600;letter-spacing:.06em;text-transform:uppercase;}
+.swadhin-sec-desc{font-size:.8rem;color:var(--ink-light);margin-top:.5rem;line-height:1.55;}
+/* RESPONSIVE */
+@media(max-width:960px){
+  .hero-content,.donate-layout,.blog-layout{grid-template-columns:1fr;gap:3rem;}
+  .hero-panel{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:2rem;}
+  .org-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:640px){
+  .grid-3,.grid-4,.grid-2{grid-template-columns:1fr;}
+  .hero-panel{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .nav-links{display:none;}
+  .nav-mob-btn{display:block;}
+  .form-row{grid-template-columns:1fr;}
+  .org-grid{grid-template-columns:1fr;}
+  .swadhin-section-grid{grid-template-columns:1fr 1fr;}
+  .blog-layout{grid-template-columns:1fr;}
+  .blog-card{grid-template-columns:1fr;}
+  .blog-card-img{display:none;}
+}
+
+/* ── LANGUAGE TOGGLE ── */
+.lang-toggle {
+  display:flex; align-items:center; gap:0; border:1.5px solid rgba(255,255,255,.25);
+  border-radius:4px; overflow:hidden; flex-shrink:0;
+}
+.lang-btn {
+  padding:.3rem .75rem; font-size:.72rem; font-weight:700; letter-spacing:.06em;
+  border:none; background:transparent; color:rgba(255,255,255,.5); cursor:pointer;
+  transition:all .2s; font-family:'Mulish',sans-serif;
+}
+.lang-btn.active { background:var(--saffron); color:#fff; }
+.lang-btn:hover:not(.active) { color:#fff; background:rgba(255,255,255,.1); }
+
+/* hide/show lang layers */
+.hi { display:none !important; }
+body.lang-hi .en { display:none !important; }
+body.lang-hi .hi { display:revert !important; }
+body.lang-hi .hi-block { display:block !important; }
+body.lang-hi .hi-flex { display:flex !important; }
+body.lang-hi .hi-grid { display:grid !important; }
+.hi-block,.hi-flex,.hi-grid { display:none !important; }
+
+/* ── MOBILE OVERRIDES ── */
+/* mobile nav handled by overlay */
+@media (max-width:860px) {
+
+  .hero-content { grid-template-columns:1fr !important; gap:2.5rem !important; padding:3.5rem 1.25rem !important; }
+  .hero-title { font-size:clamp(2rem,8vw,3rem) !important; }
+  .hero-panel { grid-template-columns:1fr 1fr !important; gap:.75rem !important; }
+  .hero-stat-card { padding:1.25rem 1rem !important; }
+  .hero-stat-num { font-size:1.8rem !important; }
+  .hero-actions { flex-direction:column; gap:.75rem; }
+  .hero-actions .btn { width:100%; justify-content:center; }
+
+  .home-intro-grid, .about-main-grid, .founder-grid, .home-diff-grid,
+  .donate-layout, .blog-layout, .join-page-grid, .events-page-grid { grid-template-columns:1fr !important; gap:2rem !important; }
+
+  .grid-3 { grid-template-columns:1fr !important; }
+  .grid-4 { grid-template-columns:1fr 1fr !important; gap:1rem !important; }
+  .grid-2 { grid-template-columns:1fr !important; }
+  .form-row { grid-template-columns:1fr !important; }
+  .org-grid { grid-template-columns:1fr 1fr !important; }
+  .swadhin-section-grid { grid-template-columns:1fr 1fr !important; }
+  .obj-grid { grid-template-columns:1fr !important; }
+  .events-home-grid { grid-template-columns:1fr !important; }
+
+  .section { padding:3.5rem 1.25rem !important; }
+  .section-sm { padding:2.5rem 1.25rem !important; }
+  .page-hero { padding:5.5rem 1.25rem 3rem !important; }
+  .preamble-section { padding:4rem 1.25rem !important; }
+  .preamble-box { padding:2rem 1.25rem !important; }
+  .cta-band { padding:3rem 1.25rem !important; }
+  .newsletter-band { padding:3rem 1.25rem !important; }
+  .newsletter-form { flex-direction:column; gap:.75rem; }
+  .newsletter-form input,.newsletter-form .btn { width:100%; }
+
+  footer { padding:3.5rem 1.25rem 2rem !important; }
+  .footer-grid { grid-template-columns:1fr !important; gap:2rem !important; }
+
+  h2 { font-size:1.75rem !important; }
+  h1 { font-size:clamp(1.9rem,7vw,2.8rem) !important; }
+
+  .blog-card { grid-template-columns:1fr !important; }
+  .blog-card-img { display:none !important; }
+  .blog-layout { grid-template-columns:1fr !important; }
+  .event-card { grid-template-columns:70px 1fr !important; }
+  .event-date-col { padding:1rem .4rem !important; }
+  .event-day { font-size:1.7rem !important; }
+  .donate-form, .modal-box { padding:1.75rem !important; }
+  .amount-grid { grid-template-columns:1fr 1fr 1fr !important; }
+  .net-stat-row { flex-wrap:wrap; gap:.5rem; }
+  .person-card { flex-direction:column; }
+  .preamble-text { font-size:.95rem !important; }
+  .about-visual { min-height:320px !important; }
+  .pull-dark { font-size:1.2rem !important; }
+  .quote-text { font-size:1rem !important; }
+
+  /* structure page wide tables scroll */
+  .org-grid-wide { overflow-x:auto; }
+}
+
+@media (max-width:520px) {
+  .hero-panel { grid-template-columns:1fr 1fr !important; }
+  .hero-stat-num { font-size:1.5rem !important; }
+  .grid-4 { grid-template-columns:1fr !important; }
+  .amount-grid { grid-template-columns:1fr 1fr !important; }
+  .org-grid { grid-template-columns:1fr !important; }
+  .swadhin-section-grid { grid-template-columns:1fr !important; }
+  .modal-box { padding:1.25rem !important; }
+  .btn-lg { padding:.85rem 1.5rem !important; font-size:.9rem !important; }
+  .ticker-item { padding:0 1.5rem !important; font-size:.72rem !important; }
+  .events-home-grid { grid-template-columns:1fr !important; }
+  .event-footer { flex-direction:column; align-items:flex-start; gap:.75rem; }
+  .page-hero-title { font-size:1.7rem !important; }
+}
+
+/* ── NAV RESTRUCTURE ── */
+.nav-inner { position:relative; }
+.nav-right { display:flex; align-items:center; gap:.75rem; }
+.nav-desktop-right { display:flex; align-items:center; gap:.75rem; }
+.nav-mobile-right  { display:none; align-items:center; gap:.6rem; }
+
+/* hamburger */
+.hamburger { background:none; border:1.5px solid rgba(255,255,255,.25); border-radius:6px;
+  width:38px; height:38px; display:flex; flex-direction:column; align-items:center;
+  justify-content:center; gap:5px; cursor:pointer; padding:0; transition:all .2s; }
+.hamburger:hover { border-color:rgba(255,255,255,.5); background:rgba(255,255,255,.08); }
+.ham-line { display:block; width:18px; height:2px; background:#fff; border-radius:2px;
+  transition:all .3s ease; transform-origin:center; }
+.hamburger.open .ham-line:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+.hamburger.open .ham-line:nth-child(2) { opacity:0; transform:scaleX(0); }
+.hamburger.open .ham-line:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+
+/* Mobile menu overlay */
+.mobile-menu-overlay {
+  display:none; position:fixed; inset:0; z-index:850;
+  background:rgba(8,18,38,.96); backdrop-filter:blur(12px);
+  flex-direction:column; padding:0;
+  overflow-y:auto;
+}
+.mobile-menu-overlay.open { display:flex; }
+.mobile-menu-header {
+  display:flex; align-items:center; justify-content:space-between;
+  padding:1rem 1.5rem; border-bottom:1px solid rgba(255,255,255,.08);
+  min-height:66px;
+}
+.mobile-menu-brand { display:flex; align-items:center; gap:.75rem; }
+.mobile-menu-close {
+  width:38px; height:38px; border-radius:50%; border:1.5px solid rgba(255,255,255,.2);
+  background:none; color:#fff; font-size:1.2rem; display:flex; align-items:center;
+  justify-content:center; cursor:pointer; transition:all .2s;
+}
+.mobile-menu-close:hover { background:rgba(255,255,255,.1); border-color:rgba(255,255,255,.4); }
+.mobile-menu-links {
+  display:flex; flex-direction:column; padding:1.5rem;
+  gap:.25rem; flex:1;
+}
+.mobile-nav-link {
+  display:flex; align-items:center; justify-content:space-between;
+  padding:.9rem 1.1rem; border-radius:10px; border:none;
+  background:transparent; color:rgba(255,255,255,.65); font-size:.97rem;
+  font-weight:600; cursor:pointer; font-family:'Mulish',sans-serif;
+  transition:all .2s; text-align:left; width:100%;
+}
+.mobile-nav-link:hover { background:rgba(255,255,255,.07); color:#fff; }
+.mobile-nav-link.active { background:rgba(212,86,10,.15); color:#FFAB6A; }
+.mobile-nav-link svg { opacity:.35; transition:opacity .2s; }
+.mobile-nav-link:hover svg { opacity:.6; }
+.mobile-nav-divider { height:1px; background:rgba(255,255,255,.07); margin:.5rem 0; }
+.mobile-menu-footer {
+  padding:1.5rem; border-top:1px solid rgba(255,255,255,.07);
+  display:flex; flex-direction:column; gap:1rem;
+}
+.mobile-lang-row { display:flex; gap:.5rem; align-items:center; }
+.mobile-lang-label { font-size:.72rem; font-weight:700; letter-spacing:.1em;
+  text-transform:uppercase; color:rgba(255,255,255,.3); }
+
+/* desktop nav-links stay horizontal */
+#nav-links { display:flex; align-items:center; gap:.1rem; }
+
+/* ── RESPONSIVE BREAKPOINTS ── */
+@media (max-width:960px) {
+  #nav-links { display:none !important; }
+  .nav-desktop-right { display:none !important; }
+  .nav-mobile-right { display:flex !important; }
+}
+@media (min-width:961px) {
+  .nav-mobile-right { display:none !important; }
+  .nav-desktop-right { display:flex !important; }
+  .mobile-menu-overlay { display:none !important; }
+}
+
+</style>
+</head>
+<body>
+
+<!-- ============================================================ NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-brand" onclick="showPage('home')">
+      <img src="data:image/jpeg;base64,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CAkYLxBDSNlNHgh5NE1AG3vAIgaEupNobIKCQVJsTx+b7qJOayACzfYhD9jDk95jslZEzqhXxfsIiXM5FBvEGB33W5gBA3CgkwQanYkNdxiVMzPFnsR0ugqz7TFCcHB/xSkoAXozIOggwNgBA2QmRE5o87JsI/4oYfCDLyGazk89o8RCC4hCIESPuf8ADkzMC6NVFIapg2w5ALcU0ICIAUUf4AXuKQe5R2jL5P1HPcHALB9hmTY1MsDJqrt9dP3CIZJAblJ+o57lnwIRdhzuOIzQ27OCL97qIgIrpMR6gIG7C07oxGMQkGSmemJNWJn1PvIwwCDzxwTyWjB7GJSmnu0IwbEA4KgoiwmNquVzZCQZBtCvDw1G65QpVoBMuWA5IQF62GOK9AwgQAN5ZErjc0KvhICYaG9DTF9KhTMSfUv4IFDbEwmE3mFMi4fyCY4GReuqaQEFd8uTrvuFP/rlXo1rFvTqqT6pNiOJDg7gfyIE4rLR/m6BuOygo7CXfUTIpKEukQKf+bUnmh49mu9aO3X+FwAfKMEvdUcijTpkXqCupvVk71u3T1jNGgGqxQSw7RdXq0Ymh92r1LR5IfZTh3hTIeBvkExh5Y/ymG9//9oADAMBAAIAAwAAABDzzzzzzzwf5RoAJjY3TzzzzzzzzzzzzzHQdnzzzzwW7B7zzzzzzzzzzxvxzzzzzzzzzyxsHbzzzzzzzVeHzzzzzzzzzzzzwJNHzzzzzocPzzzzzzzzzzzzzzxOn7zzzyIvzzzzzzzzTTzzzzzzxBvzzwfrzzzzzzzzyjjzzzzzzzxyvzy9zzzzzzzzwQzzzzzzzTzzx7yXTzzzzzzcE4QHcqCix7zzDy4xPjzwXW5D2boyNB+zyzwTzzzOllzRZ11bzzSwjBzzzzDBzzzyyPPyTzxhTDyxyTgTzzzSTzzzzyazzzyDhiyzyzSTxDzzxzzzzzynjzzxTijhijTQDzDARjzzzzzwyzzzyzzxRxjxBzzwjhTzzzzzxS73zzzzywVF2KwRiKOKVMzyyjTx/wA800d4ZDjsc888s888888788V0ZAC8888888888sY88888w88x388888888888888U8888bW8885+88888888888888888UA88888LD8888888888888886Z888888sVn8888888888888Ztc888888881SY888888888oEq88888888888YlzLU088svnUk88888888888888spO/dGexc88888888//EACoRAQACAAQDCAMBAQAAAAAAAAEAESExQVEwYZEQIEBxgcHR4aGx8FDx/9oACAEDAQE/EOArYXlBFk82a/fJ7s2D6T/oS9A9Js7ye5HloeTE7A8+OpQw30PWaryzDq1huHtYIrat7ztqofhbWL8zXOW49WkYo+uj68MMhC+rkM3z2h3oJl98Q70Vy+opXz1HluRK4BoLWf2K+0fva8YC1JEtCjTT7R3Tn3jGfxAfMRW5+Ad2ZzAvO5N/PvNhyyN36j9rXwRx8SD8lzNn77jGdYHIw8IDbY/MRNLte6YDy18Mt5MH27BbRDAMhXfBcpnU+jMiXSv3GgUkBhBF6/Erhq1H+i/NTGR9KhLNdEBy6SMTZ3bFdEaYMFldMZZrXtRqALwOfxnDsTW1HzNPZ6v7wjffpPmOyT8/EycHp8xo1rF8dW1vZbg0Y0lDqOk5dlQcbHYPd+5n9bv1V+rGrT0widu/BKnIjpeIdiXk8QuH/Tcod5xDM9g+WMq5djmkm+X0jP49pdnCmKyhTAt+r8wJ3Ht2dzAgVjixRFLnuiZTGREriLjXbjdqjmuZAeCx9pLwjrF4SxrArDuK7hAFngiFxwvM95zqkAWeAAWx10eB1ZEFwz4wuOcQ6JtwhdlO8oTXPSAbOEbbE6fXSC8x34gGmI79pN88yZL1RGJ3AzTPvdNg82XMU/EAUeAyeZmLHkyrNnOdCWxbo+bMn1wv/8QAKhEBAAIAAwcDBQEBAAAAAAAAAQARITFBIDBAUWFxkRCBwaGx0eHwUPH/2gAIAQIBAT8Q3BNiHWNaZ9CaFDq/E54+Z/xpzD8znru+IRsPqQ2knTfiWseWr7TQuu4+Gka9+xQmjW0XQsiONzjD6TT+oYPiBWvbXd5hjX3Vkduca9xc94lkup/Ywf7Oh78oCWbhi1BNB8v6QKdBvnZWMGirfP6TTRtIM4aX7n4hngDTRFa9Do8u0G9kMuebyP3AJ4HBNjwYpzTJ5mwLuK3NHhGDnhBI6+pr0YnhjyBxPn0oLZiFmtvNJlp5JnBgBLGI6qmH9jBVaQbMmAC+v4gun+dpqvI/EvXNs0gc1LC5Qw1wlGHqBcP0NukQqjvjNc08QD+Rgsx/veZ8L7wAVBLsLfb0pubGLjcFh19FUWqjqvwS/wCHyP3+IBUA6NcEaR1hs+lcMaXExiZX+kw2kGcz9h8sZTSNJN8Wv4g+cGrB84FKnc8sAbY6bGAhbHJFEMRI+eMBAWRvXl64MfWrnjMiOCx4+qXhHTbhLGkNhXBmSlfBUrleLntKvNDNnAAbYq3Ex9CE4b7OI7+nuiWQwwhrrpASzdALY4M++kLGxd4hgYit19p8qJlLMWwBnMwYaM6stWr+0BgOAyVMzY7MpyU6+W5qcye7MlVuv//EACoQAQACAQIEBQUBAQEAAAAAAAEAESExQVFhcYEQkaGxwSAwQNHwUOHx/9oACAEBAAE/EPwMVMPCWSzjLqXxM940hptY9Jd/zTep5s9D5iWo7/tBNH3/AGnojD8w2v6LoMrlVs2es52iVktcJZBDhCn/AAUoxqrHWo7V/PT1j4A4K7dkNB4EFEG3rqr6yiHOZgHzB/Ob4qaE3UfMKPjRY+NA6F0HzA3uf83AnkZ+hl1YQle+En5xmNFOBnd+41zZj64gpENEdYafmbGGNhFG0zmehvLFYmA69BmHdvCq6CC7tPgGfWFznKHz1gAlfZo4SkaRkRdzvz1ijdp85n1irxUMHNaRoKMIWd9RAvEqyuvCZGkvXH5OrQCsRAulL/8ABvK9XNHae39xC1LeNnd+JVmhAJ3mK+2R6wjfWPhpj3zfvO0u1OZp/cQQAN69vQ7Qj62Whh+IEYtbRCsMWec+JtZ6dFcPmlPOxve9t2gV+KlxsCjZH994ucuJa9jr6w9ZxrHW+NYObr8O4Vn7RQEsnLA8ngf2JsaFrTnxfSAKAETH49NQhAJSO8qXYvem9j6StimD/wBZzgaJtFifgOk7QZnm1wOLLd7TPFxN3lK2T/1FHKb/AJlrouFk5PEg5H3RsTi/E1bzD2eDDSbfd4SlANDVcCLdMRo8Dip5skDiu7On5hVSuM3+wOrxI8/6dx5wMJgXuPB5zb7jKcWt4vI5xohvU4fNQywsBvzecrGv5+KhewYd1xOcTbxm3GOAhBAWH3DJjVOgS1VmvQN1NcoFdVusKp/wNvC3Ruer4kvd7WcBy4wa4hYm/wBrAuoGvsTyj94WrkuK8DkTf/D2lDQNeNzSwSCb5xXxLxYfZsy4E+HF7Shkhxg37oXxj1/BOKpY5eC1HDzS2grQFcLbxmwimkqJeRyst/AecY4AsTku0oUdxuPf7BkQWrsRIZk6DQ6sMGBQG34RFYq8EsudIHr2iUTazVDmtG/eUu2QVivwge1gO5LNzgTutHqQW1osT6+NLU24O89aCjgdpf4VpIQOmd6vArEWTfGEbvMYSZQGQsNvcS+Y3uRRM4m6DtHzEd/wcyxyhzzclpti++3y0j9K90FrymbcG+G2BX4WjMpttlcz2RLHFy4At2LgECLoKg8iFkGKMpevmOdhdwC04V3cxD8EXAHWMObU7RGLHI8fppUyU9Os/jJp6fhjdV366+aREyLrcPMzLofwXLw1hp04acJGvlLP/daD7IlDoHuNahzZivH27geT7Gq5u43lZebybeJNDAB58qMvzBVBp+AsG3Umm8c4BudRt9PA6XpyIRdEr9ifBWeyaKzO7UBar8lAiOCHFA6yS1PqIhqfZBdF7Ilr5aYGXGx8Dgbuw7SzK57JbAoCFkitDowCs8uCkbrctzk+tWFiUkLgTOvdTR4aQkd9JbknQ89X71k5zpMJQrHZL7RRdTZXxB8p/TMcTmn7EfyFFsoqpI8a03D6OU2L0MS3aalBLHh6VCSds0+UDkE2iq9KveKeyxrPzMIsPX/iR4YjVnPZxJDe9rfomOi+NfWUUXm2e8qghmCW7ywbnTw0vi9V49PBZAX84XwAmTlMOsyHkPOpsCqIs4ZgKxel4lZveADF+cNFWvWXtHwtdziaQAaG+FYqUc5y9CYBpFu83+klzbJLKlaN3IesCQrsnqwR/Yvin7jbWcD97MXqmtYfOJLl4jcR1vj/AImL1FZp6zI94PYZ5Lv6SOchdAhTfmzVMSBBDNcNQoZLY14UeTnGNb+3yis6U98WKUOFJd5HgkyXRco4SvF77YB1ak5N3woZOw4N+G6EKG2EoogrkUVPzq8jen1tyM80A+ZkzLHbXwvExfYDusAEoCo/SsNItoz3iGAL+FZU+ykK7tsrsWbCebDqfX8NPWFGvNK/ITAjagF75ZUoVukVA3JfEDKAOBEXgIPKMf4ERrTb2V9oYYkjUEhYmnYJpl0jbzntT2Ng2I6I4mhx4AWrwIZADQpbLc1V+t0iN1qYAfn8KQ/ASkl+VEZhpN+WryneMCUVU5hd0+lfXvU03kJcO56jCbwXOw3yIFeLL4oHdBDyw1YU04Cd3tOyCIFxWen/ACLtNWB6W59CHsY1g0dW8x3hAkPQaECgDQCiV9ZJWs1uNK6lNhSAjSWYRGW5z13lv7H1M8TwLXFepoAasNaEqjZmrx4V0Ns/W03l6/wlni9xdXqx34DbiHvEDnUpq+qvzl3Lo0T5OzpNswtnFUFQDgH2HSWlaL6kIqF4S5ta93xLq1qtAQLKzGN9N2chtcDqaO7Hf9VTr6vKB/PyCubIVW6il8zCPX0gnH6Wy4ApeKBzhz0lNUq1HUOCbmE4eDwF3hTrOFl7G8btx+1f2kBYLPgb2/rd4RokM1snkmyRqWNvYpLXaYujS6nlenavsvlxzq0fbll2+9wWnNXQMyhLkCsJ76xTdVhIHOoJQH2WHm1PrCOk5peXQ8aHgUtFOJvArxeSQ7FS6b1fzlkjSSuSRbERgvwINjhriO8WhaA3DQhuuBxUrRuN1+mzDLw6V8TVdYDIRFJbbgcEw+IAmU3UHvg6htsPh0eTMaIEbxnsbO0BfPNaWWemXcN3wHVthuwTxcu7Gp3LGOUJNdXQcs3f4OkFbqxF8HBdQ87WUHE2B0zy+v0bfBPqvB7krKWurebd8hhHkgTNgND7d/IMd8QE9NKPGBX0V4W9Mw8O4gKXEGFbiCcyJ1S1LV4stYEwdR4A2qDZV7RPJpnRwUCaPM0eZ4EXr6k+AnN8Nye9nsjY1tlq7rBXsyyJx8v6xBEUUXZGhOL8aq9R4PuDYb1+5enjEqm1zcLspgs0RNGWuzY1TJyzPJzG/pb3lRPsfCtMhdaiH7jYnNnp0N9OUfXDqLq/h8Jq8Tkq1mi1jr6OHSh6qNp7U7eFMLC7XWOQz4fR/BoBo4BUT4tGOFsKm1YaVC9i3tOVjPTA8iaI3nRIsygq/r3gVVa2VsLRZFgseVrxVgsBMG54Hi45AtoDoCwTMVegS+o8YnjfqXWMrnAC3R6Ep9OVbCuWPhgfmPG7fuJvqT0cF9KCkc/rwFaEJPhqlAgfTiPqotIHtP8AgfLwUnepWPTzvD07xXto3Ti++dvABOqXP9ZHryzcs8B+c/m688nu2gWgasMYKlMge1HW4T4aBdeQ6AY1Jyt/T7QWZSb0boH9F0iA2fva9X4NoxqFafcTfUnoIbUNfXvNg+qfM1VE+2PAi7VnSMMFQKDgS5LEmv8AxL28KWg50C/eGhHGMOdw+fDVMuA16/qB8GpjWnrvnLQ3HgjZBgVRpSFA2COR6V25ydnHAYeBZVQ7Rx00p8zihotHReOUTyadoAoed5gNk9dTwWAWAfRGq5EaJOGZuJqnWOfQ83L6vhS15w8Sr6paqGWjjDT7Zsmh4Y+tyRR2UHCl4MnbEPEHrXgBY8DVxfbWMIUDZ0faGo0W30t8Q0gRW6OBH08DASAF4Y94RUhBWMPbwoVnzY+ELYl3stKaZumXXxqhUF3UibjK99QN7zeDteKa/GJXgH2TJMfY64eWgdxmu9Z2cjgcjxccEDje+EQ7QSomgBoffWZ9bpBPUIDs8EUBKbwF8Pxr54EMDzfTOom6y2w3DU8rhnBH0FY+TMQddNqjsae0SLJPLQcRMjwYLdY7ponXPiFMErml7Ve3gVip4DU/wcsIAAwBt9CI1AWI6iS4VyoDiFZ6AR/YO36J32MPKCGzTUeKY7a8pm3UT4mE1NVrpNURqyblRe4/AFR9bLQyiuKHVYfg4YjfKvGFSXiYeS5j5lkrDsfNLdGjMsYe7cvn8IlPK3NlEHQ1tHmhhVavFtoFB4mTnuwqVyRjo03v/gJpejFiVSG1bpoppwy+tBhdAOATNdIzzIsHRwDqb4+7d8vH22c7D62JZ4fHw/uaJCCy6KOZKeixHeUFIAjFq3HjtCfIFC/a93dY6Rg2wPSADQoTHgvSU4ktg3FVA3Df2rLRWf0yh+s4RAabRyXmxj+SNlhQBbK3/vOVRLgLa01zB9XauHZFyqY1qLfko5QWtU/LeEBjwy3ZxGiNexRTNXGOsCDc2hsM6V74CjmrS/Nymp4B95ejhj7FKVAMmN7DDQvM8iZbNOcwWo1a1gxJeRRNdX5kaGFvNliYQmT7fHpDMvty+6HHwtF/K7lxw5YedUy3cCvyD5jhDWsfQgA4OBvncXj6gfkGooM7pke2Zqw9/wBCBbHuD9ZLByMl985gffUiGMfqrYroRgbBxmjJ16rESVjYvdiXDArXe9EG7nOvnprPKHhXkQgYeiI/EZnpai7L8+OZX2OZCWVrV+Jsp0Zxpf8AibfXpricyqOiX2pekicb084/FldblQPWND9MlVgrLaAi+V5YuLrqx7YI3Sz8sK9Y0cQn/O2UhrZo9QqK2jxL54DLNPTglOcqKPskOyIcxvjwN/dr6DZ7t+X3KMZT/qGn0I4q/ciqYF/SoGUlMD2rXmY8OHoZKe0V6RAdeL38UJXVYoAWfKCtfeUksbknUovn5w90pFvR5mG5m3PeZgHLy8fLwzx+4NXfoqmghyQX1Rf9sltBF6WPPf6aq2X1QUxMA9z6E2tllE4Ok9XlFECK54n9kmonQvkbrLzYSC/bgHKEsKu2FpAKVjh+LrsB98TAdYPqnxEfx0Gp7r9u3JOqHHYh7iGeu/0tVM0ow57ka2zsfC9JM1Q3Vt4aeN7AAIaFYIDes6yp5fjOkAgrsC/ow3rIRwDPd/aQujtmsIfoO31VDH0ZODEFKKofUip6PD820amzCPe+qUbM8PHJ7fZwEe0sFDfYQVZBb4u8Pp2m0vVA3Ow95QsLjzg/NOwoNBpgLvgTpzhAFE0KoYtswXp9hiLpMTGLc1ndv4HT66m0pJaOtlx2jp+4GASxNE/xLgTVVWgQptx7nVgbxgNj7K6RZX3l4PJmXoNsHjPiH+G8Zq0ILt9D+0l1Trz+hD7a3lxQLhzIB4pK0Hw9YM1/wLxmVEnLubbef0lJoy9H14/dQxmGBro9vc4kMOWTgPE58ovz2VfPuByfzEedbotv58OsKv7yXHp26IqZ5HJEhA60eLh75Y2g4/LcRAXFsidQt6jzi846r+p7esDH32OhmFFp2+OpwefnKWj43a/k5y+kR7ByfywADdQEowLZFH/fzCNQYTPK5ucMGfw9P5v/AGA5MwV1V/l/9hoxWZQ6cPMg4jNvw2dJdbTl0wjq2esCahwTo/V9pjWO4Xm8ORj8U5Q6dYaOZEC9UEf2p85UIPAdxTQc/VmJdY6dUyQ/DZcxJZ+QcsW4zDUOK6D+uA1dybf1PLTrKprK4DgEOv4/OJBIzFc0MkubV5PrjuqKnMVof75dYB1/K4A47jATSLpFmsr63wK4xf6oRZqp3RAvnWDuxGXw2Tm/3xlgOebqYO1wrqy6z4rq95t+SzpM6kjnagWujqdpv8oLyXT6xZ2Y0brx8iGBuFzrv2wsV73159UPuWf1zKcSDf1IN49NNfm2XQVvA91eqM8cn06fthbKKsD57sgCLl+Ey8yCznZB68YFHht+chwlN1Wqh0dSXj/at82J3Jov899oPTTUuhpxCLMC/X4mF0gaqPmUZb0pvmW6uf7GYhzvDqDdQeAjvIhece0THGuF+SQHzhx6urKOH+JXInaXy9ZroyrnIJRylHKGOHgdfSN8PWF/if/Z" alt="NMF Logo" style="width:42px;height:42px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 2px 8px rgba(0,0,0,.3);"/>
+      <div class="nav-brand-text">
+        <div class="nav-brand-name">National Movement Front</div>
+        <div class="nav-brand-hindi">राष्ट्रीय आन्दोलन फ्रंट</div>
+      </div>
+    </div>
+    <div class="nav-links" id="nav-links">
+      <button class="nav-link active" id="nav-home" onclick="showPage('home');closeMobileMenu()"><span class="en">Home</span><span class="hi devanagari">मुखपृष्ठ</span></button>
+      <button class="nav-link"        id="nav-about" onclick="showPage('about');closeMobileMenu()"><span class="en">About</span><span class="hi devanagari">हमारे बारे में</span></button>
+      <button class="nav-link"        id="nav-ideology" onclick="showPage('ideology');closeMobileMenu()"><span class="en">Ideology</span><span class="hi devanagari">विचारधारा</span></button>
+      <button class="nav-link"        id="nav-structure" onclick="showPage('structure');closeMobileMenu()"><span class="en">Organisation</span><span class="hi devanagari">संरचना</span></button>
+      <button class="nav-link"        id="nav-events" onclick="showPage('events');closeMobileMenu()"><span class="en">Events</span><span class="hi devanagari">कार्यक्रम</span></button>
+      <button class="nav-link"        id="nav-library" onclick="showPage('library');closeMobileMenu()"><span class="en">Library</span><span class="hi devanagari">पुस्तकालय</span></button>
+      <button class="nav-link"        id="nav-blog" onclick="showPage('blog');closeMobileMenu()"><span class="en">Blog</span><span class="hi devanagari">ब्लॉग</span></button>
+      <button class="nav-link"        id="nav-donate" onclick="showPage('donate');closeMobileMenu()"><span class="en">Donate</span><span class="hi devanagari">दान करें</span></button>
+      <button class="nav-cta" onclick="showPage('join')"><span class="en">Join NMF</span><span class="hi">जुड़ें</span></button>
+      <div class="lang-toggle" style="margin-left:.5rem;" id="lang-toggle-desktop">
+        <button class="lang-btn active" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('hi')">हि</button>
+      </div>
+    </div>
+    <div class="nav-right">
+      <!-- Desktop: lang toggle + join (shown via CSS) -->
+      <div class="nav-desktop-right">
+        <div class="lang-toggle">
+          <button class="lang-btn active" id="lang-en-desk" onclick="setLang('en')">EN</button>
+          <button class="lang-btn" id="lang-hi-desk" onclick="setLang('hi')">हि</button>
+        </div>
+      </div>
+      <!-- Mobile: lang toggle + hamburger -->
+      <div class="nav-mobile-right">
+        <div class="lang-toggle">
+          <button class="lang-btn active" id="lang-en-mob" onclick="setLang('en')">EN</button>
+          <button class="lang-btn" id="lang-hi-mob" onclick="setLang('hi')">हि</button>
+        </div>
+        <button class="hamburger" id="hamburger-btn" onclick="toggleMobileMenu()" aria-label="Menu">
+          <span class="ham-line"></span>
+          <span class="ham-line"></span>
+          <span class="ham-line"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================================================ PAGE: HOME -->
+<div class="page active" id="page-home">
+
+  <section class="hero">
+    <div class="hero-bg"></div><div class="hero-grain"></div>
+    <svg class="hero-wheel" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="100" cy="100" r="96" stroke="white" stroke-width="1.5"/>
+      <circle cx="100" cy="100" r="12" fill="white"/>
+      <circle cx="100" cy="100" r="24" stroke="white" stroke-width="1"/>
+      <circle cx="100" cy="100" r="60" stroke="white" stroke-width=".75"/>
+      <line x1="100" y1="4" x2="100" y2="196" stroke="white" stroke-width=".75"/>
+      <line x1="4" y1="100" x2="196" y2="100" stroke="white" stroke-width=".75"/>
+      <line x1="32" y1="32" x2="168" y2="168" stroke="white" stroke-width=".75"/>
+      <line x1="168" y1="32" x2="32" y2="168" stroke="white" stroke-width=".75"/>
+      <line x1="68" y1="4" x2="100" y2="24" stroke="white" stroke-width="1.5"/>
+      <line x1="4" y1="68" x2="24" y2="100" stroke="white" stroke-width="1.5"/>
+      <line x1="4" y1="132" x2="24" y2="100" stroke="white" stroke-width="1.5"/>
+      <line x1="68" y1="196" x2="100" y2="176" stroke="white" stroke-width="1.5"/>
+      <line x1="132" y1="4" x2="100" y2="24" stroke="white" stroke-width="1.5"/>
+      <line x1="196" y1="68" x2="176" y2="100" stroke="white" stroke-width="1.5"/>
+      <line x1="196" y1="132" x2="176" y2="100" stroke="white" stroke-width="1.5"/>
+      <line x1="132" y1="196" x2="100" y2="176" stroke="white" stroke-width="1.5"/>
+    </svg>
+    <div class="hero-content">
+      <div>
+        <div class="hero-eyebrow"><span class="hero-eyebrow-dot"></span>Founded at JNU, New Delhi — 2019</div>
+        <h1 class="hero-title">
+  <span class="en">We are the inheritors<br>of a great tradition.<br><em>We are the NMF.</em></span>
+  <span class="hi devanagari">हम एक महान परम्परा के<br>उत्तराधिकारी हैं।<br><em>हम हैं — राष्ट्रीय आन्दोलन फ्रंट।</em></span>
+</h1>
+        <div class="hero-hindi devanagari">स्वाधीनता संघर्ष की विरासत को नयी ऊर्जा दें — देश और समाज के उत्थान के लिए।</div>
+        <div class="hero-english en">Reviving the legacy of India's freedom movement — for the uplift of nation and society.</div>
+        <div class="hero-english hi devanagari" style="font-style:normal;font-size:1rem;color:rgba(255,255,255,.55);margin-bottom:2rem">भारत के स्वाधीनता संग्राम की विरासत को नयी ऊर्जा दें — राष्ट्र और समाज के उत्थान के लिए।</div>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-lg" onclick="showPage('join')"><span class="en">Join the Movement</span><span class="hi devanagari">आन्दोलन से जुड़ें</span></button>
+          <button class="btn btn-outline-w btn-lg" onclick="showPage('about');closeMobileMenu()"><span class="en">Our Story</span><span class="hi devanagari">हमारी कहानी</span></button>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="hero-stat-card">
+          <span class="hero-stat-num">2019</span>
+          <div class="hero-stat-label"><span class="en">Founded</span><span class="hi devanagari">स्थापना</span></div>
+          <div class="hero-stat-note"><span class="en">JNU, New Delhi</span><span class="hi devanagari">जेएनयू, नई दिल्ली</span></div>
+        </div>
+        <div class="hero-stat-card">
+          <span class="hero-stat-num">12+</span>
+          <div class="hero-stat-label"><span class="en">States Active</span><span class="hi devanagari">सक्रिय राज्य</span></div>
+          <div class="hero-stat-note"><span class="en">Across India</span><span class="hi devanagari">पूरे भारत में</span></div>
+        </div>
+        <div class="hero-stat-card">
+          <span class="hero-stat-num">33</span>
+          <div class="hero-stat-label"><span class="en">Universities</span><span class="hi devanagari">विश्वविद्यालय</span></div>
+          <div class="hero-stat-note"><span class="en">Students Front active</span><span class="hi devanagari">छात्र मोर्चा सक्रिय</span></div>
+        </div>
+        <div class="hero-stat-card">
+          <span class="hero-stat-num">Non-<br style="line-height:.5"/>Electoral</span>
+          <div class="hero-stat-label"><span class="en">Political Organisation</span><span class="hi devanagari">राजनीतिक संगठन</span></div>
+          <div class="hero-stat-note"><span class="en">Cadre-based civic movement</span><span class="hi devanagari">कैडर-आधारित नागरिक आन्दोलन</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker-band">
+    <div class="ticker-track">
+      <span class="ticker-item devanagari-ticker">विरासत — Heritage</span>
+      <span class="ticker-item">Non-Violence · Secularism · Democracy · Justice</span>
+      <span class="ticker-item devanagari-ticker">नागरिकता — Citizenship</span>
+      <span class="ticker-item">Active in 12+ States — 33 Universities</span>
+      <span class="ticker-item devanagari-ticker">आन्दोलन — Movement</span>
+      <span class="ticker-item">Founded at JNU, New Delhi — 2019</span>
+      <span class="ticker-item devanagari-ticker">स्वाधीन — Free and Independent</span>
+      <span class="ticker-item">Reviving India's Freedom Movement Legacy</span>
+      <span class="ticker-item devanagari-ticker">विरासत — Heritage</span>
+      <span class="ticker-item">Non-Violence · Secularism · Democracy · Justice</span>
+      <span class="ticker-item devanagari-ticker">नागरिकता — Citizenship</span>
+      <span class="ticker-item">Active in 12+ States — 33 Universities</span>
+      <span class="ticker-item devanagari-ticker">आन्दोलन — Movement</span>
+      <span class="ticker-item">Founded at JNU, New Delhi — 2019</span>
+      <span class="ticker-item devanagari-ticker">स्वाधीन — Free and Independent</span>
+      <span class="ticker-item">Reviving India's Freedom Movement Legacy</span>
+    </div>
+  </div>
+
+  <!-- Intro -->
+  <section class="section" style="background:var(--white)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:.95fr 1.05fr;gap:5rem;align-items:center;" class="home-intro-grid">
+        <div>
+          <div class="label label-saffron mb-2"><span class="en">Who We Are</span><span class="hi devanagari">हम कौन हैं</span></div>
+          <h2><span class="en">A Non-Electoral Political Organisation</span><span class="hi devanagari">एक गैर-चुनावी राजनीतिक संगठन</span></h2>
+          <div class="divider"></div>
+          <p>The National Movement Front is dedicated to propagating the ideas of India's freedom movement in contemporary India. We believe that India's founding values — non-violence, secularism, democracy, social justice — are not museum pieces.</p>
+          <p class="mt-2">They are the living tools by which citizens must hold the nation to its promise. Founded at JNU, New Delhi in 2019, NMF has spread to 12 states and is active in 33 universities through its Students Front.</p>
+          <button class="btn btn-outline mt-3" onclick="showPage('about');closeMobileMenu()"><span class="en">Read Our Story</span><span class="hi devanagari">हमारी कहानी पढ़ें</span></button>
+        </div>
+        <div>
+          <div class="quote-block">
+            <div class="quote-text">"No legacy, especially of long-standing movements, generally lasts forever. It tends to weaken and become irrelevant if it is not continuously strengthened and extended according to changing circumstances."</div>
+            <div class="quote-attrib">— Bipin Chandra, Eminent Historian</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 Core Messages -->
+  <section class="section" style="background:var(--cream)">
+    <div class="container">
+      <div class="sec-header centered">
+        <div class="label label-navy mb-1"><span class="en">Our Three Commitments</span><span class="hi devanagari">हमारी तीन प्रतिबद्धताएं</span></div>
+        <h2>विरासत · नागरिकता · आन्दोलन</h2>
+        <div class="divider divider-center"></div>
+        <p class="sec-subtitle">Heritage, Citizenship, Movement — the three pillars on which the National Movement Front stands.</p>
+      </div>
+      <div class="grid-3">
+        <div class="pillar-card">
+          <div class="pillar-num">01</div>
+          <div class="pillar-hindi">विरासत</div>
+          <div class="pillar-title">Heritage</div>
+          <div class="pillar-desc">We are custodians of the freedom struggle's values. Gandhi, Nehru, Patel, Ambedkar, Vinoba — their vision of India belongs to every citizen. We keep it alive.</div>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-num">02</div>
+          <div class="pillar-hindi">नागरिकता</div>
+          <div class="pillar-title">Citizenship</div>
+          <div class="pillar-desc">A citizen is not a spectator. Democracy demands participation, vigilance, and service. NMF calls every Indian to fulfil their civic duty — and shows them how.</div>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-num">03</div>
+          <div class="pillar-hindi">आन्दोलन</div>
+          <div class="pillar-title">Movement</div>
+          <div class="pillar-desc">We are not a party seeking votes. We are a movement building a cadre — people rooted in their communities, working for democratic institutions, justice, and pluralism.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What Makes Us Different -->
+  <section class="section" style="background:var(--navy)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;" class="home-diff-grid">
+        <div>
+          <div class="label label-gold mb-2"><span class="en">What Makes Us Different</span><span class="hi devanagari">हमारी विशेषता</span></div>
+          <h2 style="color:white"><span class="en">A Cadre-Based Civic Movement</span><span class="hi devanagari">एक कैडर-आधारित नागरिक आन्दोलन</span></h2>
+          <div style="width:56px;height:3px;background:#FFD580;border-radius:2px;margin:1.25rem 0;"></div>
+          <p style="color:rgba(255,255,255,.55);margin-bottom:2rem;">NMF is not a conventional political organisation. Here is what distinguishes us from parties and other civic groups:</p>
+          <div style="display:flex;flex-direction:column;gap:.75rem;">
+            <div class="net-stat-row"><div><div class="net-stat-name">Non-Electoral</div><div class="net-stat-sub">We do not contest elections or support any political party</div></div><div style="width:10px;height:10px;border-radius:50%;background:var(--saffron);flex-shrink:0;"></div></div>
+            <div class="net-stat-row"><div><div class="net-stat-name">Cadre-Based</div><div class="net-stat-sub">We build people, not rallies</div></div><div style="width:10px;height:10px;border-radius:50%;background:#FFD580;flex-shrink:0;"></div></div>
+            <div class="net-stat-row"><div><div class="net-stat-name">Multi-Lingual</div><div class="net-stat-sub">We work in Hindi, English, and Urdu</div></div><div style="width:10px;height:10px;border-radius:50%;background:var(--green-h);flex-shrink:0;"></div></div>
+            <div class="net-stat-row"><div><div class="net-stat-name">Plural</div><div class="net-stat-sub">Our membership spans all religions, castes, and regions</div></div><div style="width:10px;height:10px;border-radius:50%;background:#90CAF9;flex-shrink:0;"></div></div>
+            <div class="net-stat-row"><div><div class="net-stat-name">Service-Oriented</div><div class="net-stat-sub">Present in Bihar floods, Kerala floods, and grassroots action</div></div><div style="width:10px;height:10px;border-radius:50%;background:#A5D6A7;flex-shrink:0;"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="pull-dark">"I wanted to focus on grassroots issues and not formal politics. Something different had to be done. Our ideology is to uphold the legacy of the freedom struggle and create a cadre-based political movement."</div>
+          <div class="pull-dark-attrib">— Prof. Saurabh Bajpai, Founder, NMF</div>
+          <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--r-lg);padding:1.5rem;margin-top:2rem;">
+            <div style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:.75rem;">NMF Footprint</div>
+            <div class="net-stat-row"><div class="net-stat-name">States Active</div><div class="net-stat-val">12+</div></div>
+            <div class="net-stat-row"><div class="net-stat-name">Universities (Students Front)</div><div class="net-stat-val">33</div></div>
+            <div class="net-stat-row" style="margin-bottom:0"><div class="net-stat-name">Publication — Swadhin (since 2016)</div><div class="net-stat-val">3</div></div>
+            <div style="font-size:.7rem;color:rgba(255,255,255,.25);margin-top:.5rem;padding-left:.5rem">Languages: Hindi, English, Urdu</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Upcoming Events Preview -->
+  <section class="section" style="background:var(--white)">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:3rem;flex-wrap:wrap;gap:1rem;">
+        <div><div class="label label-navy mb-1"><span class="en">Upcoming</span><span class="hi devanagari">आगामी</span></div><h2><span class="en">Events &amp; Programmes</span><span class="hi devanagari">कार्यक्रम एवं गतिविधियाँ</span></h2><div class="divider"></div></div>
+        <button class="btn btn-outline" onclick="showPage('events');closeMobileMenu()"><span class="en">View All Events</span><span class="hi devanagari">सभी कार्यक्रम देखें</span></button>
+      </div>
+      <div class="grid-3 events-home-grid">
+        <div class="card" style="cursor:pointer" onclick="openEventModal('ev1')">
+          <div style="background:var(--navy);padding:1.5rem;display:grid;grid-template-columns:60px 1fr;gap:1rem;align-items:center;">
+            <div style="text-align:center;"><div style="font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:#fff;line-height:1">12</div><div style="font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#FFD580">May</div></div>
+            <div><div class="label label-saffron" style="margin-bottom:.4rem">National</div><div style="font-weight:700;color:#fff;font-size:.9rem;line-height:1.3">Freedom Movement Heritage Conclave</div></div>
+          </div>
+          <div class="card-body"><p style="font-size:.83rem;color:var(--ink-light);line-height:1.6;margin-bottom:1rem">Annual national conclave on the ideas and continuing relevance of India's independence movement.</p><div style="display:flex;justify-content:space-between;align-items:center;"><span style="font-size:.75rem;color:var(--ink-pale);font-weight:600">New Delhi</span><button class="btn btn-primary btn-sm" onclick="event.stopPropagation();openEventModal('ev1')">Register</button></div></div>
+        </div>
+        <div class="card" style="cursor:pointer" onclick="openEventModal('ev2')">
+          <div style="background:var(--green);padding:1.5rem;display:grid;grid-template-columns:60px 1fr;gap:1rem;align-items:center;">
+            <div style="text-align:center;"><div style="font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:#fff;line-height:1">20</div><div style="font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#A5D6A7">May</div></div>
+            <div><div class="label label-green" style="margin-bottom:.4rem">Students</div><div style="font-weight:700;color:#fff;font-size:.9rem;line-height:1.3">National Movement Students Front — Campus Organising Workshop</div></div>
+          </div>
+          <div class="card-body"><p style="font-size:.83rem;color:var(--ink-light);line-height:1.6;margin-bottom:1rem">Organising workshop for Students Front units in universities across India. Open to students from all 33 active campuses.</p><div style="display:flex;justify-content:space-between;align-items:center;"><span style="font-size:.75rem;color:var(--ink-pale);font-weight:600">Online + Physical</span><button class="btn btn-green btn-sm" onclick="event.stopPropagation();openEventModal('ev2')">Register</button></div></div>
+        </div>
+        <div class="card" style="cursor:pointer" onclick="openEventModal('ev3')">
+          <div style="background:var(--gold);padding:1.5rem;display:grid;grid-template-columns:60px 1fr;gap:1rem;align-items:center;">
+            <div style="text-align:center;"><div style="font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:#fff;line-height:1">1</div><div style="font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#FFF9C4">Jun</div></div>
+            <div><div class="label label-gold" style="margin-bottom:.4rem">Cultural</div><div style="font-weight:700;color:#fff;font-size:.9rem;line-height:1.3">Abhivyakti Cultural Programme — Ganga-Jamuni Tehzeeb</div></div>
+          </div>
+          <div class="card-body"><p style="font-size:.83rem;color:var(--ink-light);line-height:1.6;margin-bottom:1rem">A celebration of India's composite syncretic culture through music, poetry, theatre, and performance.</p><div style="display:flex;justify-content:space-between;align-items:center;"><span style="font-size:.75rem;color:var(--ink-pale);font-weight:600">Delhi / Online</span><button class="btn btn-navy btn-sm" onclick="event.stopPropagation();openEventModal('ev3')">Register</button></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Preamble -->
+  <section class="preamble-section">
+    <div class="container-sm">
+      <div class="text-center"><div class="label label-gold mb-2">Our Foundation</div><h2 style="color:white">The Preamble to the Constitution of India</h2><div style="width:56px;height:3px;background:#FFD580;border-radius:2px;margin:1.25rem auto;"></div></div>
+      <div class="preamble-box">
+        <div class="preamble-opener">"</div>
+        <p class="preamble-text">WE, THE PEOPLE OF INDIA, having solemnly resolved to constitute India into a <strong>SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC</strong> and to secure to all its citizens:<br><br><strong>JUSTICE,</strong> social, economic and political;<br><strong>LIBERTY</strong> of thought, expression, belief, faith and worship;<br><strong>EQUALITY</strong> of status and of opportunity;<br>and to promote among them all<br><strong>FRATERNITY</strong> assuring the dignity of the individual and the <strong>unity and integrity of the Nation;</strong><br><br>IN OUR CONSTITUENT ASSEMBLY this twenty-sixth day of November, 1949, do <strong>HEREBY ADOPT, ENACT AND GIVE TO OURSELVES THIS CONSTITUTION.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container-sm">
+      <h2><span class="en">Become a Custodian of India's Democratic Tradition</span><span class="hi devanagari">भारत की लोकतांत्रिक विरासत के संरक्षक बनें</span></h2>
+      <p><span class="en">NMF is not looking for followers. We are looking for custodians — people ready to take responsibility for the idea of India.</span><span class="hi devanagari">एनएमएफ अनुयायी नहीं, संरक्षक खोज रहा है — ऐसे लोग जो भारत के विचार की जिम्मेदारी लेने के लिए तैयार हों।</span></p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <button class="btn btn-navy btn-lg" onclick="showPage('join')"><span class="en">Join NMF</span><span class="hi devanagari">एनएमएफ से जुड़ें</span></button>
+        <button class="btn btn-outline-w btn-lg" onclick="showPage('donate');closeMobileMenu()"><span class="en">Support the Movement</span><span class="hi devanagari">आन्दोलन का साथ दें</span></button>
+      </div>
+    </div>
+  </section>
+
+  <div class="newsletter-band">
+    <div style="max-width:600px;margin:0 auto;text-align:center;">
+      <div class="label label-navy mb-2" style="margin:0 auto 1rem">Stay Informed</div>
+      <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:.75rem"><span class="en">Subscribe to the Newsletter</span><span class="hi devanagari">समाचार पत्र सदस्यता लें</span></h2>
+      <p style="color:var(--ink-light);margin-bottom:2rem"><span class="en">Receive updates on events, Swadhin articles, campaign news, and the movement's progress across India.</span><span class="hi devanagari">कार्यक्रमों, स्वाधीन लेखों, अभियान समाचारों और पूरे भारत में आन्दोलन की प्रगति के बारे में अपडेट पाएं।</span></p>
+      <div class="newsletter-form" id="nl-form-home"><input type="email" id="nl-email-home" placeholder="ईमेल पता / Email address"/><button class="btn btn-primary" onclick="subscribeNewsletter('home')"><span class="en">Subscribe</span><span class="hi devanagari">सदस्य बनें</span></button></div>
+      <div class="newsletter-success" id="nl-success-home">Thank you! You are now subscribed to the NMF newsletter.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ PAGE: ABOUT -->
+<div class="page" id="page-about">
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="page-hero-label"><span class="en">About NMF</span><span class="hi devanagari">हमारे बारे में</span></div>
+      <div class="page-hero-hindi devanagari">हमारे बारे में</div>
+      <h1 class="page-hero-title"><span class="en">The Story of the National Movement Front</span><span class="hi devanagari">राष्ट्रीय आन्दोलन फ्रंट की कहानी</span></h1>
+      <p class="page-hero-desc">Founded at JNU in 2019, rooted in India's freedom struggle, and committed to building an active, values-driven citizenry.</p>
+    </div>
+  </div>
+
+  <section class="section" style="background:var(--white)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;" class="about-main-grid">
+        <div>
+          <div class="label label-saffron mb-2"><span class="en">Who We Are</span><span class="hi devanagari">हम कौन हैं</span></div>
+          <h2>An Organisation Dedicated to the Ideas of India's Freedom Movement</h2>
+          <div class="divider"></div>
+          <p>The National Movement Front is an organisation dedicated to the propagation of the ideas and values of India's independence movement. We are not a political party in the conventional sense — we do not contest elections. We are a cadre-based civic movement that works at the grassroots level to strengthen democratic institutions, resist communalism, and revive the spirit of active citizenship.</p>
+          <p class="mt-2">Our governance model is unique: we call our leaders <strong>Custodians (संरक्षक)</strong> — not presidents or chairpersons. The word captures our purpose. We do not own this tradition. We steward it.</p>
+          <div class="quote-block mt-3">
+            <div class="quote-text">"एक नागरिक होने के नाते देश के प्रति क्या दायित्व होते हैं, लोग यह भूल चुके हैं। उन्हें यह दायित्व निभाना होगा।"</div>
+            <div class="quote-attrib">— Resolution, First National Convention, Gujarat Vidyapith, August 2019</div>
+          </div>
+        </div>
+        <div>
+          <div style="background:var(--navy);border-radius:var(--r-xl);padding:2.5rem;">
+            <div style="font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:1.5rem;">Our Story — Key Milestones</div>
+            <div style="display:flex;flex-direction:column;gap:1.5rem;">
+              <div style="display:flex;gap:1rem;"><div style="width:3px;background:var(--saffron);border-radius:2px;flex-shrink:0;margin-top:4px;"></div><div><div style="color:#FFD580;font-size:.72rem;font-weight:700;letter-spacing:.08em;margin-bottom:.3rem;">2016</div><div style="color:#fff;font-weight:700;font-size:.9rem;margin-bottom:.2rem;">Swadhin Publication Founded</div><div style="color:rgba(255,255,255,.45);font-size:.8rem;line-height:1.5;">Tri-lingual online publication in Hindi, English, and Urdu — independent journalism rooted in freedom movement values.</div></div></div>
+              <div style="display:flex;gap:1rem;"><div style="width:3px;background:#FFD580;border-radius:2px;flex-shrink:0;margin-top:4px;"></div><div><div style="color:#FFD580;font-size:.72rem;font-weight:700;letter-spacing:.08em;margin-bottom:.3rem;">2019</div><div style="color:#fff;font-weight:700;font-size:.9rem;margin-bottom:.2rem;">NMF Founded at JNU, New Delhi</div><div style="color:rgba(255,255,255,.45);font-size:.8rem;line-height:1.5;">Prof. Saurabh Bajpai assembles students and activists around the ideology of Gandhi and Nehru.</div></div></div>
+              <div style="display:flex;gap:1rem;"><div style="width:3px;background:var(--green-h);border-radius:2px;flex-shrink:0;margin-top:4px;"></div><div><div style="color:#FFD580;font-size:.72rem;font-weight:700;letter-spacing:.08em;margin-bottom:.3rem;">August 2019</div><div style="color:#fff;font-weight:700;font-size:.9rem;margin-bottom:.2rem;">First National Convention — Gujarat Vidyapith</div><div style="color:rgba(255,255,255,.45);font-size:.8rem;line-height:1.5;">Held at the university founded by Mahatma Gandhi himself in 1920. Delegates from 12+ states. Central resolution: revive the traditions of the freedom struggle.</div></div></div>
+              <div style="display:flex;gap:1rem;"><div style="width:3px;background:#90CAF9;border-radius:2px;flex-shrink:0;margin-top:4px;"></div><div><div style="color:#FFD580;font-size:.72rem;font-weight:700;letter-spacing:.08em;margin-bottom:.3rem;">2019–Present</div><div style="color:#fff;font-weight:700;font-size:.9rem;margin-bottom:.2rem;">Expansion to 12 States, 33 Universities</div><div style="color:rgba(255,255,255,.45);font-size:.8rem;line-height:1.5;">Students Front active across India. Community service in Bihar and Kerala floods. The Olympiad educational competition launched.</div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--cream)">
+    <div class="container">
+      <div class="sec-header"><div class="label label-navy mb-1">The Founder</div><h2>Prof. Saurabh Bajpai</h2><div class="divider"></div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;" class="founder-grid">
+        <div>
+          <p>Prof. Saurabh Bajpai was born in <strong>Lakhimpur Kheri, Uttar Pradesh</strong>, on the border of India and Nepal. He studied in a Hindi-medium government school. His political awakening came early: he witnessed communal violence as a child, and his family helped him understand the dangers of communalism.</p>
+          <p class="mt-2">His student political journey began at 16. He worked with AISA and SFI before leaving both, concluding that their understanding of Indian society and communal politics was flawed. By his late teens, he was deeply influenced by Gandhi and the values of the freedom struggle.</p>
+          <p class="mt-2">He founded a cultural organisation called <strong>Abhivyakti</strong> — assembling 40 people around the ideology of Gandhi and Nehru — which became an influential unit. After coming to JNU, he founded the National Movement Front.</p>
+          <p class="mt-2">He holds a doctoral degree and is a professor by profession. Within three years of NMF's founding, the movement had spread to 12 states across India.</p>
+        </div>
+        <div>
+          <div class="quote-block">
+            <div class="quote-text">"I wanted to focus on grassroots issues and not formal politics. Something different had to be done. Our ideology is to uphold the legacy of the freedom struggle and create a cadre-based political movement."</div>
+            <div class="quote-attrib">— Prof. Saurabh Bajpai, Founder, NMF (NewsPlatform, September 25, 2020)</div>
+          </div>
+          <div style="background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-lg);padding:1.5rem;margin-top:1.5rem">
+            <div style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mid);margin-bottom:1rem">Why the Freedom Movement?</div>
+            <p style="font-size:.85rem;line-height:1.7">People ask us why we speak about the freedom struggle when there are so many contemporary issues. The answer is simple: <strong>popular consciousness is shaped by history.</strong> Today, history is being systematically distorted. It is important for citizens to know why Gandhi matters, what Sardar Patel achieved, and how Nehru thought — not as distant figures, but as architects of the republic in which we all live.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================ PAGE: IDEOLOGY -->
+<div class="page" id="page-ideology">
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="page-hero-label"><span class="en">Objectives and Ideology</span><span class="hi devanagari">उद्देश्य एवं विचारधारा</span></div>
+      <div class="page-hero-hindi devanagari">उद्देश्य एवं विचारधारा</div>
+      <h1 class="page-hero-title"><span class="en">What We Stand For</span><span class="hi devanagari">हम किसके लिए खड़े हैं</span></h1>
+      <p class="page-hero-desc">Our objectives are clear. Our ideological roots run deep into the traditions of India's independence movement.</p>
+    </div>
+  </div>
+
+  <section class="section" style="background:var(--white)">
+    <div class="container">
+      <div class="sec-header centered"><div class="label label-saffron mb-1">Our Core Objectives</div><h2>Five Commitments to Democratic India</h2><div class="divider divider-center"></div></div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;" class="obj-grid">
+        <div class="pillar-card"><div class="pillar-num">01</div><div class="pillar-title">Propagate the Ideas of the Freedom Movement</div><div class="pillar-desc">Spread awareness of the values, principles, and vision of India's independence movement among citizens, especially the youth. The freedom movement was not just a political event — it was a moral and social revolution.</div></div>
+        <div class="pillar-card"><div class="pillar-num">02</div><div class="pillar-title">Strengthen Democratic Institutions</div><div class="pillar-desc">Work actively for the preservation and strengthening of India's democratic institutions — the Constitution, the judiciary, the free press, and the right to dissent. Democracy is not self-sustaining; it requires active citizens.</div></div>
+        <div class="pillar-card"><div class="pillar-num">03</div><div class="pillar-title">Resist Communalism and Divisiveness</div><div class="pillar-desc">Uphold India's composite culture — the Ganga-Jamuni tehzeeb — and resist all forces that divide citizens along lines of religion, caste, or region. A secular and plural India is not an option; it is the founding premise of the republic.</div></div>
+        <div class="pillar-card"><div class="pillar-num">04</div><div class="pillar-title">Restore Trust in Politics</div><div class="pillar-desc">Restore citizens' trust in political life through transparent, values-based civic engagement. Cynicism about politics is dangerous — it creates a vacuum that authoritarianism fills. Citizens must re-engage.</div></div>
+        <div class="pillar-card"><div class="pillar-num">05</div><div class="pillar-title">Build an Active Citizenry</div><div class="pillar-desc">Mobilise citizens — especially youth — around the idea of civic duty. Being Indian is not passive. The Constitution begins: "We, the People of India..." That "We" carries responsibility.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--navy)">
+    <div class="container">
+      <div class="sec-header centered"><div class="label label-gold mb-1" style="color:#FFD580;background:rgba(184,133,30,.15)">Ideological Roots</div><h2 style="color:#fff">Our Philosophical Foundations</h2><div style="width:56px;height:3px;background:#FFD580;border-radius:2px;margin:1.25rem auto;"></div></div>
+      <div class="grid-4" style="gap:1.5rem;">
+        <div class="val-big"><div class="val-big-letter">ग</div><div class="val-big-name">Gandhian Values</div><div class="val-big-eng">Non-Violence, Truth, Service</div><div class="val-big-desc">Ahimsa, Satya, Seva, and the dignity of every human being. Gandhi showed that political change and social service are not opposites — they are the same work.</div></div>
+        <div class="val-big"><div class="val-big-letter">न</div><div class="val-big-name">Nehruvian Secularism</div><div class="val-big-eng">Plural, Modern, Democratic</div><div class="val-big-desc">A state that belongs equally to citizens of all faiths. Nehru's vision of India as a plural, modern, democratic republic — where the poorest citizen is as much "Bharat Mata" as any other.</div></div>
+        <div class="val-big"><div class="val-big-letter">स</div><div class="val-big-name">Constitutional Democracy</div><div class="val-big-eng">Justice, Liberty, Equality, Fraternity</div><div class="val-big-desc">The Indian Constitution is a living compact among the people of India. NMF's work is grounded in constitutional values — these are not slogans. They are the terms of our social contract.</div></div>
+        <div class="val-big"><div class="val-big-letter">ग</div><div class="val-big-name">Ganga-Jamuni Tehzeeb</div><div class="val-big-eng">Composite Tradition</div><div class="val-big-desc">India's freedom movement was built by Hindus, Muslims, Sikhs, Christians, and people of every background. This syncretic culture of the subcontinent is India's greatest civilisational strength.</div></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================ PAGE: STRUCTURE -->
+<div class="page" id="page-structure">
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="page-hero-label"><span class="en">Organisation Structure</span><span class="hi devanagari">संगठन संरचना</span></div>
+      <div class="page-hero-hindi devanagari">संरचना</div>
+      <h1 class="page-hero-title"><span class="en">Leadership and Governance</span><span class="hi devanagari">नेतृत्व एवं शासन</span></h1>
+      <p class="page-hero-desc">NMF is governed by Custodians — not presidents or chairpersons. The word captures our purpose: we steward a heritage, not wield power.</p>
+    </div>
+  </div>
+
+  <section class="section" style="background:var(--white)">
+    <div class="container">
+      <div style="max-width:780px;margin-bottom:3rem;">
+        <div class="label label-saffron mb-2">Governance Model</div>
+        <h2>Committee and Council of Custodians</h2>
+        <div class="divider"></div>
+        <p>NMF is governed by two bodies: the <strong>Committee of Custodians (कमेटी ऑफ़ कस्टोडियंस)</strong>, which is the executive body, and the <strong>Council of Custodians (काउंसिल ऑफ़ कस्टोडियंस)</strong>, which is the broader governing body. The word "Custodian" is deliberate — NMF's leadership does not see itself as wielding power. It sees itself as stewarding a heritage.</p>
+      </div>
+
+      <div class="label label-navy mb-2">National Co-ordinators (राष्ट्रीय संयोजक)</div>
+      <div class="grid-2" style="gap:1.5rem;margin-bottom:2.5rem;">
+        <div class="person-card" style="background:var(--navy);border:none;"><div class="person-av" style="background:var(--saffron);width:52px;height:52px;font-size:1.4rem;flex-shrink:0;">S</div><div><div class="person-name" style="color:#fff;font-size:1rem;">Sujata Chaudhary</div><div class="person-role">National Co-ordinator</div><div class="person-bio" style="color:rgba(255,255,255,.5);">National Co-ordinator, National Movement Front</div></div></div>
+        <div class="person-card" style="background:var(--navy);border:none;"><div class="person-av" style="background:var(--saffron);width:52px;height:52px;font-size:1.4rem;flex-shrink:0;">S</div><div><div class="person-name" style="color:#fff;font-size:1rem;">Saurabh Bajpai</div><div class="person-role">National Co-ordinator &amp; Founder</div><div class="person-bio" style="color:rgba(255,255,255,.5);">Founder of NMF. Professor, JNU. Doctoral degree. Born Lakhimpur Kheri, UP.</div></div></div>
+      </div>
+
+      <div class="label label-green mb-2">National Co-co-ordinators (राष्ट्रीय सहसंयोजक)</div>
+      <div class="grid-2" style="gap:1.5rem;margin-bottom:2.5rem;">
+        <div class="person-card"><div class="person-av" style="background:var(--green);">M</div><div><div class="person-name">Mohammad Anas</div><div class="person-role">National Co-co-ordinator</div></div></div>
+        <div class="person-card"><div class="person-av" style="background:var(--green);">A</div><div><div class="person-name">Atal Tiwari</div><div class="person-role">National Co-co-ordinator</div></div></div>
+      </div>
+
+      <div class="label label-ink mb-2">National Organizers — 13 Members (राष्ट्रीय संगठक)</div>
+      <div class="org-grid" style="margin-bottom:2.5rem;">
+        <div class="org-name-chip">Manoj Meeta</div><div class="org-name-chip">Sonu Rajesh</div><div class="org-name-chip">Mudita Vidrohi</div>
+        <div class="org-name-chip">Renu Shukla</div><div class="org-name-chip">Alok Mall</div><div class="org-name-chip">Anirudh Pandheria</div>
+        <div class="org-name-chip">Richa Raj</div><div class="org-name-chip">Gautam Sharma</div><div class="org-name-chip">Ramsharan Tandon</div>
+        <div class="org-name-chip">Naveen Joshi</div><div class="org-name-chip">Prabha Majumdar</div><div class="org-name-chip">Jaywanti Shukla</div>
+        <div class="org-name-chip" style="grid-column:span 1">Pawan Yadav</div>
+      </div>
+
+      <div class="label label-ink mb-2">National Co-organizers — 5 Members (राष्ट्रीय सहसंगठक)</div>
+      <div class="org-grid" style="margin-bottom:2.5rem;">
+        <div class="org-name-chip">Krishna Mishra</div><div class="org-name-chip">Ramesh Kumar</div><div class="org-name-chip">Siddhant Raj</div>
+        <div class="org-name-chip">Prajlya Prasad</div><div class="org-name-chip">Vibhanshu Rajesh Kalla</div>
+      </div>
+
+      <div class="grid-3" style="gap:1.5rem;margin-bottom:2.5rem;">
+        <div>
+          <div class="label label-saffron mb-2">National Secretaries (राष्ट्रीय सचिव)</div>
+          <div style="display:flex;flex-direction:column;gap:.6rem;">
+            <div class="org-name-chip">Rupesh Kumar</div><div class="org-name-chip">Anu Bajpai</div><div class="org-name-chip">Subir De</div>
+          </div>
+        </div>
+        <div>
+          <div class="label label-gold mb-2">National Treasurer (राष्ट्रीय कोषाध्यक्ष)</div>
+          <div class="org-name-chip">Kalpana Singh Rathore</div>
+        </div>
+        <div>
+          <div class="label label-navy mb-2">Publicity Committee (राष्ट्रीय प्रचार समिति)</div>
+          <div style="display:flex;flex-direction:column;gap:.6rem;">
+            <div class="org-name-chip">Sneh Bhaavsar</div><div class="org-name-chip">Mohit Khan</div><div class="org-name-chip">Sunny Kumar Rana</div>
+            <div class="org-name-chip">Sandeep Gupta</div><div class="org-name-chip">Abdul Hannan Khan</div><div class="org-name-chip">Sankalp Raj</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-3" style="gap:1.5rem;margin-bottom:2.5rem;">
+        <div>
+          <div class="label label-ink mb-2">Media Committee — Tri-lingual (राष्ट्रीय मीडिया समिति)</div>
+          <div style="display:flex;flex-direction:column;gap:.6rem;">
+            <div class="org-name-chip">Abid Anwar <span class="org-role-chip">Urdu</span></div>
+            <div class="org-name-chip">Anwar Jamal <span class="org-role-chip">English</span></div>
+            <div class="org-name-chip">Rahul Pandey <span class="org-role-chip">Hindi</span></div>
+            <div class="org-name-chip">Abhishek Kumar <span class="org-role-chip">Hindi</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="label label-green mb-2">Swadhin — Online Publication (स्वाधीन)</div>
+          <div style="display:flex;flex-direction:column;gap:.6rem;">
+            <div class="org-name-chip">Prabha Majumdar <span class="org-role-chip">Editor</span></div>
+            <div class="org-name-chip">Prasann Prabhakar <span class="org-role-chip">Editor</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="label label-saffron mb-2">Abhivyakti — Cultural Committee (अभिव्यक्ति)</div>
+          <div style="display:flex;flex-direction:column;gap:.6rem;">
+            <div class="org-name-chip">Vagish Jha</div><div class="org-name-chip">Jaywanti Shukla</div>
+            <div class="org-name-chip">Gaurav Srivastava 'Masto'</div><div class="org-name-chip">Himanshu Bajpai</div>
+            <div class="org-name-chip">Anu Bajpai</div><div class="org-name-chip">Rahul Pandey</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="label label-navy mb-2">Council of Custodians — Additional Members (काउंसिल ऑफ़ कस्टोडियंस)</div>
+      <div class="org-grid">
+        <div class="org-name-chip">Gandharwika</div><div class="org-name-chip">Amarendranarayan Chaudhary</div><div class="org-name-chip">Dilip Rastogi</div>
+        <div class="org-name-chip">Shubhra Mishra</div><div class="org-name-chip">Dhiraj Mitra</div><div class="org-name-chip">Yugaanvita Chaudhary</div>
+        <div class="org-name-chip">Anubhav Kumar</div><div class="org-name-chip">Hemant Parashar</div><div class="org-name-chip">Ashish Ranjan Dixit</div>
+        <div class="org-name-chip">Narendra Pundarik</div><div class="org-name-chip">Sunny Dhiman</div><div class="org-name-chip">Shashibhushan Gupta</div>
+        <div class="org-name-chip">Ayaz Mirza</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================ PAGE: EVENTS -->
+<div class="page" id="page-events">
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="page-hero-label"><span class="en">Events and Programmes</span><span class="hi devanagari">कार्यक्रम एवं गतिविधियाँ</span></div>
+      <div class="page-hero-hindi devanagari">गतिविधियाँ</div>
+      <h1 class="page-hero-title"><span class="en">NMF Events, Programmes, and Activities</span><span class="hi devanagari">एनएमएफ के कार्यक्रम एवं गतिविधियाँ</span></h1>
+      <p class="page-hero-desc">National conclaves, campus workshops, cultural programmes, and The Olympiad — find an NMF event near you.</p>
+    </div>
+  </div>
+  <section class="section" style="background:var(--cream)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:2fr 1fr;gap:2.5rem;align-items:start;" class="events-page-grid">
+        <div>
+          <div style="display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem;">
+            <span class="category-tag active" onclick="filterEvents('all',this)">All</span>
+            <span class="category-tag" onclick="filterEvents('national',this)">National</span>
+            <span class="category-tag" onclick="filterEvents('students',this)">Students</span>
+            <span class="category-tag" onclick="filterEvents('cultural',this)">Cultural</span>
+            <span class="category-tag" onclick="filterEvents('olympiad',this)">Olympiad</span>
+            <span class="category-tag" onclick="filterEvents('webinar',this)">Webinars</span>
+          </div>
+          <div id="events-list">
+            <div class="event-card" data-cat="national"><div class="event-date-col"><div class="event-day">12</div><div class="event-month">May</div></div><div class="event-body"><div style="display:flex;gap:.75rem;align-items:center;margin-bottom:.75rem;"><span class="label label-saffron">National</span></div><div class="event-title">Freedom Movement Heritage Conclave — Annual National Convention</div><div class="event-desc">Annual national conclave on the ideas and continuing relevance of India's independence movement. Delegates from all 12+ active states. Open to all NMF members and sympathisers.</div><div class="event-footer"><span class="event-loc">New Delhi</span><button class="btn btn-primary btn-sm" onclick="openEventModal('ev1')"><span class="en">Register Now</span><span class="hi devanagari">पंजीकरण करें</span></button></div></div></div>
+            <div class="event-card" data-cat="students"><div class="event-date-col" style="background:var(--green)"><div class="event-day">20</div><div class="event-month" style="color:#A5D6A7">May</div></div><div class="event-body"><div style="margin-bottom:.75rem"><span class="label label-green">Students Front</span></div><div class="event-title">National Movement Students Front — Campus Organising Workshop</div><div class="event-desc">A comprehensive organising workshop for all Students Front units across the 33 active university campuses. Covers study circles, awareness campaigns, and civic engagement methods.</div><div class="event-footer"><span class="event-loc">Online + Physical (Multi-city)</span><button class="btn btn-green btn-sm" onclick="openEventModal('ev2')"><span class="en">Register Now</span><span class="hi devanagari">पंजीकरण करें</span></button></div></div></div>
+            <div class="event-card" data-cat="cultural"><div class="event-date-col" style="background:var(--gold)"><div class="event-day">1</div><div class="event-month" style="color:#FFF9C4">Jun</div></div><div class="event-body"><div style="margin-bottom:.75rem"><span class="label label-gold">Cultural — Abhivyakti</span></div><div class="event-title">Abhivyakti Programme — Ganga-Jamuni Tehzeeb Celebration</div><div class="event-desc">A cultural programme celebrating India's composite syncretic tradition through music, poetry, theatre, and performance. Organised by NMF's national cultural committee Abhivyakti.</div><div class="event-footer"><span class="event-loc">Delhi / Online</span><button class="btn btn-navy btn-sm" onclick="openEventModal('ev3')"><span class="en">Register Now</span><span class="hi devanagari">पंजीकरण करें</span></button></div></div></div>
+            <div class="event-card" data-cat="olympiad"><div class="event-date-col" style="background:#6B3FA0"><div class="event-day">15</div><div class="event-month" style="color:#CE93D8">Jun</div></div><div class="event-body"><div style="margin-bottom:.75rem"><span class="label" style="background:#F3E5F5;color:#6B3FA0">The Olympiad</span></div><div class="event-title">The Olympiad — Freedom Movement and Constitutional Values Competition</div><div class="event-desc">NMF's flagship educational competition focused on India's freedom movement, constitutional values, and national history. Aimed at students across the country to build historical consciousness.</div><div class="event-footer"><span class="event-loc">Pan-India (Online)</span><button class="btn btn-sm" style="background:#6B3FA0;color:#fff;border:none;padding:.5rem 1.2rem;border-radius:var(--r-sm);font-weight:700;font-size:.8rem" onclick="openEventModal('ev4')"><span class="en">Register Now</span><span class="hi devanagari">पंजीकरण करें</span></button></div></div></div>
+            <div class="event-card" data-cat="webinar"><div class="event-date-col" style="background:#1565C0"><div class="event-day">22</div><div class="event-month" style="color:#90CAF9">Jun</div></div><div class="event-body"><div style="margin-bottom:.75rem"><span class="label" style="background:#E3F2FD;color:#1565C0">Webinar</span></div><div class="event-title">Swadhin Webinar — Communalism and the Constitutional Order</div><div class="event-desc">A public webinar hosted by Swadhin, NMF's tri-lingual online publication, on the constitutional and legal dimensions of India's communal challenge.</div><div class="event-footer"><span class="event-loc">Online</span><button class="btn btn-sm" style="background:#1565C0;color:#fff;border:none;padding:.5rem 1.2rem;border-radius:var(--r-sm);font-weight:700;font-size:.8rem" onclick="openEventModal('ev5')"><span class="en">Register Now</span><span class="hi devanagari">पंजीकरण करें</span></button></div></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="sidebar-box"><div class="sidebar-title">Propose an Event</div><p style="font-size:.83rem;color:var(--ink-light);line-height:1.6;margin-bottom:1.25rem">Have a programme idea in your city or campus? NMF organisers will support you with resources and coordination.</p><button class="btn btn-primary btn-block" onclick="openModal('propose-modal')">Submit Proposal</button></div>
+          <div class="sidebar-box"><div class="sidebar-title">Stay Updated</div><p style="font-size:.82rem;color:var(--ink-light);margin-bottom:1rem">Get event updates and movement news by email.</p><div style="display:flex;flex-direction:column;gap:.6rem;"><input type="email" id="nl-email-events" placeholder="Your email" style="padding:.7rem 1rem;border:1.5px solid var(--border);border-radius:var(--r-sm);font-size:.87rem;outline:none;"/><button class="btn btn-navy btn-block" onclick="subscribeNewsletter('events')">Subscribe</button></div><div class="newsletter-success" id="nl-success-events" style="text-align:left">Subscribed! Thank you.</div></div>
+          <div class="sidebar-box"><div class="sidebar-title">NMF on Social Media</div><p style="font-size:.82rem;color:var(--ink-light);margin-bottom:1rem">Follow us for daily updates on events and the movement.</p><div style="display:flex;flex-direction:column;gap:.6rem;"><a href="https://twitter.com/wethenmf" target="_blank" class="btn btn-outline btn-block">Twitter/X — @wethenmf</a><a href="https://facebook.com/wethenmf" target="_blank" class="btn btn-outline btn-block">Facebook — wethenmf</a></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================ PAGE: JOIN -->
+<div class="page" id="page-join">
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="page-hero-label"><span class="en">Join NMF</span><span class="hi devanagari">एनएमएफ से जुड़ें</span></div>
+      <div class="page-hero-hindi devanagari">हमसे जुड़ें</div>
+      <h1 class="page-hero-title"><span class="en">Become a Custodian</span><span class="hi devanagari">संरक्षक बनें</span></h1>
+      <p class="page-hero-desc">NMF is not looking for followers. We are looking for custodians — people ready to take responsibility for the idea of India.</p>
+    </div>
+  </div>
+  <section class="section" style="background:var(--cream)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:.85fr 1.15fr;gap:4rem;align-items:start;" class="join-page-grid">
+        <div>
+          <div class="label label-green mb-2">Why Join NMF?</div>
+          <h2 style="margin-bottom:1rem">Who Can Join?</h2>
+          <div class="divider"></div>
+          <p style="margin-bottom:2rem">If you believe that the values of the freedom movement — non-violence, secularism, democracy, justice — are worth defending in the present, you have a home in NMF.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:2rem">
+            <span class="label label-ink">Students (Students Front — 33 Universities)</span>
+            <span class="label label-ink">Professionals</span>
+            <span class="label label-ink">Researchers and Writers</span>
+            <span class="label label-ink">Community Workers</span>
+            <span class="label label-ink">Cultural Workers (Abhivyakti)</span>
+            <span class="label label-ink">Lawyers and Legal Professionals</span>
+            <span class="label label-ink">Educators and Teachers</span>
+            <span class="label label-ink">Concerned Citizens</span>
+          </div>
+          <div style="background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-lg);padding:1.5rem;margin-bottom:2rem">
+            <div style="font-weight:700;font-size:.85rem;margin-bottom:1rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-mid)">What We Ask of You</div>
+            <div class="join-step"><div class="step-circle" style="background:var(--navy)">1</div><div><div class="step-title">Commitment to Non-Violence, Secularism, and Constitutional Democracy</div></div></div>
+            <div class="join-step"><div class="step-circle" style="background:var(--navy)">2</div><div><div class="step-title">Willingness to Engage with History — to Understand Where India Came From</div></div></div>
+            <div class="join-step"><div class="step-circle" style="background:var(--navy)">3</div><div><div class="step-title">Readiness to Serve — Not Just Opine</div></div></div>
+            <div class="join-step" style="margin-bottom:0"><div class="step-circle" style="background:var(--green)">4</div><div><div class="step-title">No Requirement of Any Religious, Caste, or Political Affiliation</div></div></div>
+          </div>
+          <div class="quote-block">
+            <div class="quote-text">"आपका सहयोग हमारी पूँजी है" — Your support is our capital.</div>
+            <div class="quote-attrib">NMF runs entirely on voluntary contributions of its members and supporters.</div>
+          </div>
+        </div>
+        <div style="background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-xl);padding:2.5rem;box-shadow:var(--shadow-s)" id="vol-form-wrap">
+          <h3 style="margin-bottom:.25rem">Join NMF — Registration</h3>
+          <p style="font-size:.83rem;color:var(--ink-light);margin-bottom:1.75rem">Fill in your details and an NMF organiser in your area will be in touch within 5 working days.</p>
+          <div class="form-row"><div class="form-group"><label>First Name *</label><input type="text" id="v-fname" placeholder="Your first name"/></div><div class="form-group"><label>Last Name *</label><input type="text" id="v-lname" placeholder="Last name"/></div></div>
+          <div class="form-row"><div class="form-group"><label>Mobile *</label><input type="tel" id="v-mobile" placeholder="+91"/></div><div class="form-group"><label>Email *</label><input type="email" id="v-email" placeholder="email@example.com"/></div></div>
+          <div class="form-row"><div class="form-group"><label>State *</label><select id="v-state"><option value="">Select State</option><option>Andhra Pradesh</option><option>Assam</option><option>Bihar</option><option>Chhattisgarh</option><option>Delhi (NCT)</option><option>Gujarat</option><option>Haryana</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Punjab</option><option>Rajasthan</option><option>Tamil Nadu</option><option>Telangana</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option></select></div><div class="form-group"><label>City / District *</label><input type="text" id="v-district" placeholder="Your city or district"/></div></div>
+          <div class="form-group"><label>Are you a student?</label><select id="v-student"><option value="">Select</option><option value="yes">Yes — I want to join the Students Front</option><option value="no">No — General membership</option></select></div>
+          <div class="form-group" id="univ-field"><label>University / College (if student)</label><input type="text" id="v-univ" placeholder="Name of your university or college"/></div>
+          <div class="form-group"><label>How would you like to contribute? (select all that apply)</label><div id="skills-wrap" style="margin-top:.5rem"><span class="skill-chip" onclick="this.classList.toggle('active')">Writing / Research</span><span class="skill-chip" onclick="this.classList.toggle('active')">Campus Organising</span><span class="skill-chip" onclick="this.classList.toggle('active')">Community Work</span><span class="skill-chip" onclick="this.classList.toggle('active')">Cultural / Abhivyakti</span><span class="skill-chip" onclick="this.classList.toggle('active')">Legal</span><span class="skill-chip" onclick="this.classList.toggle('active')">Media / Design</span><span class="skill-chip" onclick="this.classList.toggle('active')">Translation</span><span class="skill-chip" onclick="this.classList.toggle('active')">Disaster Relief</span></div></div>
+          <div class="form-group"><label>Why do you want to join NMF? (optional)</label><textarea id="v-motivation" placeholder="Share your motivation..."></textarea></div>
+          <button class="btn btn-primary btn-block btn-lg" onclick="submitVolForm()"><span class="en">Submit Registration</span><span class="hi devanagari">पंजीकरण करें</span></button>
+          <p class="form-note">By joining, you commit to the values of non-violence, secularism, and constitutional democracy. NMF accepts no corporate or electoral party funding.</p>
+        </div>
+        <div style="display:none;background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-xl);box-shadow:var(--shadow-s);padding:3rem;text-align:center" id="vol-success">
+          <div style="width:72px;height:72px;border-radius:50%;background:var(--green-p);border:2px solid var(--green);margin:0 auto 1.5rem;display:flex;align-items:center;justify-content:center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <h2 style="color:var(--green);margin-bottom:.5rem">Welcome to NMF!</h2>
+          <p style="color:var(--ink-mid);margin-bottom:1.5rem">Your registration has been received. An NMF organiser in your area will be in touch within 5 working days.</p>
+          <div class="vol-id-box" id="vol-id-display">Registration ID: NMF-2025-000000</div>
+          <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:1.5rem"><button class="btn btn-primary" onclick="showPage('library')">Explore the Library</button><button class="btn btn-outline" onclick="resetVolForm()">Register Another Member</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================ PAGE: LIBRARY -->
+<div class="page" id="page-library">
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="page-hero-label"><span class="en">Resource Library</span><span class="hi devanagari">पुस्तकालय</span></div>
+      <div class="page-hero-hindi devanagari">पुस्तकालय एवं संसाधन</div>
+      <h1 class="page-hero-title"><span class="en">NMF Library — Swadhin Archive and Resources</span><span class="hi devanagari">एनएमएफ पुस्तकालय — स्वाधीन संग्रह एवं संसाधन</span></h1>
+      <p class="page-hero-desc">Freedom movement texts, Swadhin articles, constitutional documents, training materials, and video lectures — all free.</p>
+    </div>
+  </div>
+  <section class="section" style="background:var(--cream)">
+    <div class="container">
+      <div class="lib-tabs">
+        <button class="lib-tab active" onclick="switchLibTab('docs',this)">All Documents</button>
+        <button class="lib-tab" onclick="switchLibTab('freedom',this)">Freedom Movement</button>
+        <button class="lib-tab" onclick="switchLibTab('constitution',this)">Constitution</button>
+        <button class="lib-tab" onclick="switchLibTab('swadhin',this)">Swadhin Archive</button>
+        <button class="lib-tab" onclick="switchLibTab('training',this)">Training</button>
+        <button class="lib-tab" onclick="switchLibTab('videos',this)">Video Bank</button>
+      </div>
+      <div class="lib-panel active" id="lib-docs">
+        <div class="lib-toolbar">
+          <div class="lib-search-wrap"><svg class="lib-search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--ink-pale)" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><input type="text" class="lib-search" placeholder="Search documents..." oninput="filterDocs(this.value)"/></div>
+          <span style="font-size:.82rem;color:var(--ink-light)">Showing <strong id="doc-count">9</strong> resources</span>
+        </div>
+        <div class="grid-3" id="docs-grid">
+          <div class="card" data-cat="freedom"><div class="lib-card-img lib-thumb-gold"><svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div><div class="card-body"><div class="lib-card-tag">Freedom Movement</div><div class="lib-card-title">Hind Swaraj — Mahatma Gandhi</div><div class="lib-card-meta">Book · Hindi and English · Free PDF</div><button class="btn btn-outline btn-sm" style="margin-top:1rem">Download Free</button></div></div>
+          <div class="card" data-cat="freedom"><div class="lib-card-img lib-thumb-gold"><svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div><div class="card-body"><div class="lib-card-tag">Freedom Movement</div><div class="lib-card-title">The Discovery of India — Jawaharlal Nehru</div><div class="lib-card-meta">Book · English · Free PDF</div><button class="btn btn-outline btn-sm" style="margin-top:1rem">Download Free</button></div></div>
+          <div class="card" data-cat="freedom"><div class="lib-card-img lib-thumb-orange"><svg viewBox="0 0 24 24" fill="none" stroke="var(--saffron)" stroke-width="1.5"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div><div class="card-body"><div class="lib-card-tag">Freedom Movement</div><div class="lib-card-title">Annihilation of Caste — Dr. B.R. Ambedkar</div><div class="lib-card-meta">Speech / Essay · English · Free PDF</div><button class="btn btn-outline btn-sm" style="margin-top:1rem">Download Free</button></div></div>
+          <div class="card" data-cat="constitution"><div class="lib-card-img lib-thumb-blue"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div><div class="card-body"><div class="lib-card-tag" style="color:var(--navy)">Constitution</div><div class="lib-card-title">The Constitution of India — Full Text and Preamble</div><div class="lib-card-meta">PDF · English and Hindi · 395 Articles</div><button class="btn btn-outline btn-sm" style="margin-top:1rem">Download Free</button></div></div>
+          <div class="card" data-cat="constitution"><div class="lib-card-img lib-thumb-blue"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="card-body"><div class="lib-card-tag" style="color:var(--navy)">Constitution</div><div class="lib-card-title">Fundamental Rights — A Citizen's Plain-Language Guide</div><div class="lib-card-meta">PDF · 8 Languages · 24 pages</div><button class="btn btn-outline btn-sm" style="margin-top:1rem">Download Free</button></div></div>
+          <div class="card" data-cat="swadhin"><div class="lib-card-img lib-thumb-ink"><svg viewBox="0 0 24 24" fill="none" stroke="var(--ink-mid)" stroke-width="1.5"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div><div class="card-body"><div class="lib-card-tag" style="color:var(--ink-mid)">Swadhin Archive</div><div class="lib-card-title">समसामयिक — Current Affairs and Political Commentary Archive</div><div class="lib-card-meta">Swadhin · Hindi, English, Urdu · Since 2016</div><button class="btn btn-outline btn-sm" style="margin-top:1rem">Read Archive</button></div></div>
+          <div class="card" data-cat="swadhin"><div class="lib-card-img lib-thumb-ink"><svg viewBox="0 0 24 24" fill="none" stroke="var(--ink-mid)" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div><div class="card-body"><div class="lib-card-tag" style="color:var(--ink-mid)">Swadhin Archive</div><div class="lib-card-title">इतिहासबोध — Historical Consciousness Series</div><div class="lib-card-meta">Swadhin · Hindi · Long-form essays</div><button class="btn btn-outline btn-sm" style="margin-top:1rem">Read Archive</button></div></div>
+          <div class="card" data-cat="training"><div class="lib-card-img lib-thumb-green"><svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><div class="card-body"><div class="lib-card-tag" style="color:var(--green)">Training</div><div class="lib-card-title">NMF Cadre Orientation Manual — New Member Guide</div><div class="lib-card-meta">PDF · 35 pages · For new NMF members</div><button class="btn btn-outline btn-sm" style="margin-top:1rem">Download Free</button></div></div>
+          <div class="card" data-cat="training"><div class="lib-card-img lib-thumb-green"><svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div class="card-body"><div class="lib-card-tag" style="color:var(--green)">Training</div><div class="lib-card-title">How to Run a Campus Study Circle — Students Front Guide</div><div class="lib-card-meta">Guide · For Students Front units</div><button class="btn btn-outline btn-sm" style="margin-top:1rem">Download Free</button></div></div>
+        </div>
+      </div>
+      <div class="lib-panel" id="lib-videos">
+        <div class="lib-toolbar"><div class="lib-search-wrap"><svg class="lib-search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--ink-pale)" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><input type="text" class="lib-search" placeholder="Search videos..."/></div><span style="font-size:.82rem;color:var(--ink-light)">6 videos available</span></div>
+        <div class="grid-3">
+          <div class="video-card"><div class="video-thumb" style="background:linear-gradient(135deg,#0C1E40,#163260)" onclick="openVideoModal('Gandhi and the Idea of India — A Lecture by Prof. Saurabh Bajpai','52:18')"><div class="video-play"><svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></div><div class="video-duration">52:18</div></div><div class="video-body"><div class="video-label">Freedom Movement</div><div class="video-title">Gandhi and the Idea of India — A Lecture by Prof. Saurabh Bajpai</div><div class="video-meta">Prof. Saurabh Bajpai · NMF · 2023</div></div></div>
+          <div class="video-card"><div class="video-thumb" style="background:linear-gradient(135deg,#1C5C30,#247A3E)" onclick="openVideoModal('The Preamble — What It Means and Why It Matters','38:45')"><div class="video-play"><svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></div><div class="video-duration">38:45</div></div><div class="video-body"><div class="video-label">Constitution</div><div class="video-title">The Preamble — What It Means and Why It Matters</div><div class="video-meta">NMF · 2024</div></div></div>
+          <div class="video-card"><div class="video-thumb" style="background:linear-gradient(135deg,#B8851E,#D4A030)" onclick="openVideoModal('Ganga-Jamuni Tehzeeb — India's Composite Culture','1:04:20')"><div class="video-play"><svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></div><div class="video-duration">1:04:20</div></div><div class="video-body"><div class="video-label">Cultural — Abhivyakti</div><div class="video-title">Ganga-Jamuni Tehzeeb — India's Composite Culture</div><div class="video-meta">Abhivyakti · NMF · 2024</div></div></div>
+          <div class="video-card"><div class="video-thumb" style="background:linear-gradient(135deg,#5D4037,#8D6E63)" onclick="openVideoModal('Ambedkar and the Constitution — Lecture Series Part 1','44:30')"><div class="video-play"><svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></div><div class="video-duration">44:30</div></div><div class="video-body"><div class="video-label">Constitutional Values</div><div class="video-title">Ambedkar and the Constitution — Lecture Series Part 1</div><div class="video-meta">NMF · Swadhin · 2023</div></div></div>
+          <div class="video-card"><div class="video-thumb" style="background:linear-gradient(135deg,#1565C0,#1976D2)" onclick="openVideoModal('The Olympiad — Introduction and Preparation Guide','28:00')"><div class="video-play"><svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></div><div class="video-duration">28:00</div></div><div class="video-body"><div class="video-label">The Olympiad</div><div class="video-title">The Olympiad — Introduction and Preparation Guide for Students</div><div class="video-meta">NMF Students Front · 2024</div></div></div>
+          <div class="video-card"><div class="video-thumb" style="background:linear-gradient(135deg,#6B3FA0,#8E24AA)" onclick="openVideoModal('NMF Swadhin Webinar — Communalism and Democracy','1:12:00')"><div class="video-play"><svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></div><div class="video-duration">1:12:00</div></div><div class="video-body"><div class="video-label">Swadhin Webinar</div><div class="video-title">NMF Swadhin Webinar — Communalism and the Democratic Order</div><div class="video-meta">Swadhin · NMF · 2024</div></div></div>
+        </div>
+      </div>
+
+      <!-- Swadhin Sections Info -->
+      <div id="lib-swadhin-info" style="display:none">
+        <div class="sec-header"><div class="label label-ink mb-1">Swadhin — स्वाधीन</div><h2>NMF's Online Tri-lingual Publication</h2><div class="divider"></div><p class="sec-subtitle">Swadhin (meaning "independent" or "free") is NMF's online publication. Active since December 2016, it publishes long-form essays, historical analysis, political commentary, and primary documents in Hindi, English, and Urdu.</p></div>
+        <div class="swadhin-section-grid">
+          <div class="swadhin-sec"><div class="swadhin-sec-hindi">समसामयिक</div><div class="swadhin-sec-eng">Current Affairs</div><div class="swadhin-sec-desc">Political commentary and analysis of contemporary issues through the lens of freedom movement values.</div></div>
+          <div class="swadhin-sec"><div class="swadhin-sec-hindi">इतिहासबोध</div><div class="swadhin-sec-eng">Historical Consciousness</div><div class="swadhin-sec-desc">Understanding India's past to navigate the present — long-form historical essays and primary source analysis.</div></div>
+          <div class="swadhin-sec"><div class="swadhin-sec-hindi">गंगा-जमुनी तहज़ीब</div><div class="swadhin-sec-eng">Composite Culture</div><div class="swadhin-sec-desc">The syncretic traditions of the Indian subcontinent — cultural essays, music, poetry, and heritage.</div></div>
+          <div class="swadhin-sec"><div class="swadhin-sec-hindi">साहित्य</div><div class="swadhin-sec-eng">Literature</div><div class="swadhin-sec-desc">Literary criticism and creative writing rooted in the democratic and pluralist tradition of Indian literature.</div></div>
+          <div class="swadhin-sec"><div class="swadhin-sec-hindi">पत्रकारिता</div><div class="swadhin-sec-eng">Journalism</div><div class="swadhin-sec-desc">Media analysis, press freedom, and the role of independent journalism in a democratic society.</div></div>
+          <div class="swadhin-sec"><div class="swadhin-sec-hindi">दस्तावेज़</div><div class="swadhin-sec-eng">Documents</div><div class="swadhin-sec-desc">Primary sources, movement records, official texts, and archival materials from India's freedom struggle.</div></div>
+        </div>
+        <div class="mt-3 text-center"><a href="https://swaadheen.blogspot.com" target="_blank" class="btn btn-navy btn-lg">Visit Swadhin Publication</a></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================ PAGE: BLOG -->
+<div class="page" id="page-blog">
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="page-hero-label"><span class="en">Articles and Perspectives</span><span class="hi devanagari">लेख एवं विचार</span></div>
+      <div class="page-hero-hindi devanagari">विचार एवं लेख</div>
+      <h1 class="page-hero-title"><span class="en">The NMF Blog</span><span class="hi devanagari">एनएमएफ ब्लॉग</span></h1>
+      <p class="page-hero-desc">Perspectives from the movement — historical analysis, political commentary, and reflections on the idea of India.</p>
+    </div>
+  </div>
+  <section class="section" style="background:var(--cream)" id="blog-list-section">
+    <div class="container">
+      <div class="blog-layout">
+        <div>
+          <div class="blog-featured" onclick="openArticle('article1')">
+            <div class="blog-featured-img"><div class="blog-feat-bg">स्व</div><span class="label label-saffron">Featured</span></div>
+            <div class="blog-featured-body">
+              <div class="blog-meta" style="color:rgba(255,255,255,.4);margin-bottom:.75rem"><span>Freedom Movement</span><span>April 10, 2025</span><span>10 min read</span></div>
+              <div class="blog-featured-title">Why the Freedom Movement's Legacy Is Not Just History — It Is the Crisis of the Present</div>
+              <div class="blog-featured-excerpt">Popular consciousness is shaped by history. Today, history is being systematically distorted. Understanding why Gandhi matters, what Sardar Patel achieved, and how Nehru thought is not an academic exercise — it is the minimum condition for democratic citizenship.</div>
+            </div>
+          </div>
+          <div class="blog-card" onclick="openArticle('article2')"><div class="blog-card-img"><svg viewBox="0 0 24 24" fill="none" stroke="var(--ink-pale)" stroke-width="1.5" width="36" height="36"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="blog-card-body"><span class="label label-green" style="margin-bottom:.5rem">Ideology</span><div class="blog-card-title">Ganga-Jamuni Tehzeeb — India's Composite Culture as Political Programme</div><div class="blog-card-excerpt">The syncretic culture of the Indian subcontinent is not a relic of nostalgia. It is the most powerful answer to communalism that has ever existed — and it lives in the daily life of ordinary Indians.</div><div class="blog-meta-sm">NMF Editorial · April 3, 2025 · 7 min read</div></div></div>
+          <div class="blog-card" onclick="openArticle('article3')"><div class="blog-card-img"><svg viewBox="0 0 24 24" fill="none" stroke="var(--ink-pale)" stroke-width="1.5" width="36" height="36"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div class="blog-card-body"><span class="label label-navy" style="margin-bottom:.5rem">Students Front</span><div class="blog-card-title">Building Democratic Consciousness on Campus — NMF Students Front at 33 Universities</div><div class="blog-card-excerpt">What does it mean to run a study circle on the freedom movement in a university in 2025? Our Students Front organisers from across India reflect on the work and the challenge.</div><div class="blog-meta-sm">NMF Students Front · March 28, 2025 · 6 min read</div></div></div>
+          <div class="blog-card" onclick="openArticle('article4')"><div class="blog-card-img"><svg viewBox="0 0 24 24" fill="none" stroke="var(--ink-pale)" stroke-width="1.5" width="36" height="36"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div class="blog-card-body"><span class="label label-gold" style="margin-bottom:.5rem">Analysis</span><div class="blog-card-title">The Custodian Model — Why NMF Does Not Have a President</div><div class="blog-card-excerpt">Most organisations have a president or chairperson. NMF has Custodians. This is not a semantic choice. It reflects a fundamental position on power, heritage, and accountability that shapes everything we do.</div><div class="blog-meta-sm">Prof. Saurabh Bajpai · March 20, 2025 · 8 min read</div></div></div>
+        </div>
+        <div>
+          <div class="sidebar-box"><div class="sidebar-title">Categories</div><div><span class="category-tag active">All</span><span class="category-tag">Freedom Movement</span><span class="category-tag">Ideology</span><span class="category-tag">Students Front</span><span class="category-tag">Swadhin</span><span class="category-tag">Analysis</span><span class="category-tag">Ganga-Jamuni</span><span class="category-tag">Community Service</span></div></div>
+          <div class="sidebar-box"><div class="sidebar-title">Swadhin Publication</div><p style="font-size:.82rem;color:var(--ink-light);margin-bottom:1rem">Read NMF's full tri-lingual online publication — Hindi, English, and Urdu — at Swadhin.</p><a href="https://swaadheen.blogspot.com" target="_blank" class="btn btn-navy btn-block">Visit swaadheen.blogspot.com</a></div>
+          <div class="sidebar-box"><div class="sidebar-title">Newsletter</div><p style="font-size:.82rem;color:var(--ink-light);margin-bottom:1rem">Get new articles and movement updates every two weeks.</p><div style="display:flex;flex-direction:column;gap:.6rem"><input type="email" id="nl-email-blog" placeholder="Your email" style="padding:.7rem 1rem;border:1.5px solid var(--border);border-radius:var(--r-sm);font-size:.87rem;outline:none"/><button class="btn btn-primary btn-block" onclick="subscribeNewsletter('blog')">Subscribe</button></div><div class="newsletter-success" id="nl-success-blog" style="text-align:left">Subscribed! Thank you.</div></div>
+          <div class="sidebar-box"><div class="sidebar-title">Write for NMF</div><p style="font-size:.82rem;color:var(--ink-light);margin-bottom:1rem">We welcome contributions from members, scholars, and citizens — in Hindi, English, or Urdu.</p><button class="btn btn-outline btn-block" onclick="openModal('write-modal')">Submit an Article</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" style="background:var(--white);display:none" id="article-section">
+    <div class="container"><div style="max-width:780px"><div class="back-link" onclick="closeArticle()"><span>&#8592;</span>Back to Blog</div><div id="article-content"></div></div></div>
+  </section>
+</div>
+
+<!-- ============================================================ PAGE: DONATE -->
+<div class="page" id="page-donate">
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="page-hero-label"><span class="en">Support NMF</span><span class="hi devanagari">एनएमएफ का सहयोग करें</span></div>
+      <div class="page-hero-hindi devanagari">सहयोग करें</div>
+      <h1 class="page-hero-title"><span class="en">Donate to the National Movement Front</span><span class="hi devanagari">राष्ट्रीय आन्दोलन फ्रंट को दान करें</span></h1>
+      <p class="page-hero-desc">"आपका सहयोग हमारी पूँजी है" — Your support is our capital. NMF runs entirely on voluntary citizen contributions.</p>
+    </div>
+  </div>
+  <section class="section" style="background:var(--cream)">
+    <div class="container">
+      <div class="donate-layout">
+        <div>
+          <div class="label label-saffron mb-2">Why Donate?</div>
+          <h2 style="margin-bottom:.75rem">NMF Accepts No Corporate or Party Funding</h2>
+          <div class="divider"></div>
+          <p>The National Movement Front accepts no corporate funding, no government grants, and no funding from any electoral political party. Every rupee that sustains this movement comes from citizens who believe in its purpose.</p>
+          <div class="quote-block mt-3"><div class="quote-text">"आपका सहयोग हमारी पूँजी है" — Your support is our capital.</div></div>
+          <div style="margin-top:2rem">
+            <div class="label label-navy mb-2">How Your Donation Is Used</div>
+            <div class="donate-use-item"><div class="donate-use-bar"></div><div><div class="donate-use-pct">40%</div><div style="font-weight:700;font-size:.88rem;">Cadre Building and Training</div><div style="font-size:.8rem;color:var(--ink-light);margin-top:.2rem">Member training, study circles, residential workshops, and organising capacity building.</div></div></div>
+            <div class="donate-use-item"><div class="donate-use-bar"></div><div><div class="donate-use-pct">25%</div><div style="font-weight:700;font-size:.88rem;">Swadhin Publication and Research</div><div style="font-size:.8rem;color:var(--ink-light);margin-top:.2rem">Maintaining the tri-lingual publication, producing research materials, and the Freedom Struggle Publication.</div></div></div>
+            <div class="donate-use-item"><div class="donate-use-bar"></div><div><div class="donate-use-pct">20%</div><div style="font-weight:700;font-size:.88rem;">Events, Conventions, and The Olympiad</div><div style="font-size:.8rem;color:var(--ink-light);margin-top:.2rem">National conventions, campus events, cultural programmes, and the annual Olympiad competition.</div></div></div>
+            <div class="donate-use-item"><div class="donate-use-bar"></div><div><div class="donate-use-pct">15%</div><div style="font-weight:700;font-size:.88rem;">Community Service and Disaster Relief</div><div style="font-size:.8rem;color:var(--ink-light);margin-top:.2rem">Supporting cadre present during floods and other disasters, and ongoing community work across 12+ states.</div></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="donate-form" id="donate-form-wrap">
+            <h3 style="margin-bottom:.25rem">Make a Donation</h3>
+            <p style="font-size:.83rem;color:var(--ink-light);margin-bottom:2rem">All donations support NMF's civic and educational work. We are a registered organisation.</p>
+            <div style="font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mid);margin-bottom:.75rem">Select Amount (INR)</div>
+            <div class="amount-grid">
+              <button class="amount-btn" onclick="selectAmount(250,this)">Rs. 250</button>
+              <button class="amount-btn popular" onclick="selectAmount(500,this)">Rs. 500</button>
+              <button class="amount-btn" onclick="selectAmount(1000,this)">Rs. 1,000</button>
+              <button class="amount-btn" onclick="selectAmount(2500,this)">Rs. 2,500</button>
+              <button class="amount-btn" onclick="selectAmount(5000,this)">Rs. 5,000</button>
+              <button class="amount-btn" onclick="selectAmount(10000,this)">Rs. 10,000</button>
+            </div>
+            <div class="form-group"><label>Or Enter Custom Amount (INR)</label><input type="number" id="custom-amount" placeholder="Enter amount" oninput="customAmountInput()"/></div>
+            <div style="font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mid);margin-bottom:.75rem">Frequency</div>
+            <div style="display:flex;gap:.75rem;margin-bottom:1.5rem">
+              <button class="pay-method active" onclick="setFreq(this)">One-Time</button>
+              <button class="pay-method" onclick="setFreq(this)">Monthly</button>
+              <button class="pay-method" onclick="setFreq(this)">Annual</button>
+            </div>
+            <div class="form-row"><div class="form-group"><label>Full Name *</label><input type="text" id="d-name" placeholder="Your full name"/></div><div class="form-group"><label>Email *</label><input type="email" id="d-email" placeholder="email@example.com"/></div></div>
+            <div class="form-group"><label>Phone (optional)</label><input type="tel" id="d-phone" placeholder="+91"/></div>
+            <div style="font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mid);margin-bottom:.75rem">Payment Method</div>
+            <div style="display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:1.5rem">
+              <button class="pay-method active" onclick="setPayMethod(this)">UPI</button>
+              <button class="pay-method" onclick="setPayMethod(this)">Net Banking</button>
+              <button class="pay-method" onclick="setPayMethod(this)">Card</button>
+              <button class="pay-method" onclick="setPayMethod(this)">Cheque / DD</button>
+            </div>
+            <div class="form-group"><label>Message (optional)</label><input type="text" id="d-message" placeholder="A message of solidarity..."/></div>
+            <button class="btn btn-primary btn-block btn-lg" onclick="submitDonation()"><span class="en">Donate Now</span><span class="hi devanagari">अभी दान करें</span></button>
+            <p class="form-note">NMF accepts no corporate or electoral party funding. Every contribution comes from citizens. Official receipt will be emailed.</p>
+          </div>
+          <div style="display:none;background:var(--white);border:1px solid var(--border-l);border-radius:var(--r-xl);padding:3rem;box-shadow:var(--shadow-s);text-align:center" id="donate-success">
+            <div style="width:72px;height:72px;border-radius:50%;background:var(--green-p);border:2px solid var(--green);margin:0 auto 1.5rem;display:flex;align-items:center;justify-content:center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <h2 style="color:var(--green);margin-bottom:.5rem">Thank You for Your Support</h2>
+            <p style="color:var(--ink-mid);max-width:400px;margin:0 auto 1.5rem">Your contribution sustains NMF's civic work across 12+ states and 33 universities. An official receipt will be emailed to you.</p>
+            <div id="donate-receipt" style="background:var(--cream-mid);border:1px solid var(--border);border-radius:var(--r-md);padding:1.25rem;margin-bottom:1.75rem;text-align:left;font-size:.83rem"><div style="font-weight:700;margin-bottom:.5rem">Donation Confirmation</div><div id="donate-receipt-content"></div></div>
+            <button class="btn btn-outline" onclick="resetDonation()">Make Another Donation</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================ FOOTER -->
+<footer id="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">National Movement Front</div>
+        <div class="footer-brand-hindi devanagari">राष्ट्रीय आन्दोलन फ्रंट</div>
+        <div class="tricolor" style="width:100px;margin-bottom:1.25rem"><span></span><span></span><span></span></div>
+        <p class="footer-desc">A non-electoral political organisation dedicated to propagating the ideas of India's freedom movement. Founded at JNU, New Delhi in 2019. Active in 12+ states and 33 universities.</p>
+        <a class="footer-email" href="mailto:nmfindia.in">nmfindia.in</a>
+        <div class="footer-social">
+          <a href="https://twitter.com/wethenmf" target="_blank">Twitter — @wethenmf</a>
+          <a href="https://facebook.com/wethenmf" target="_blank">Facebook</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-label"><span class="en">The Movement</span><span class="hi devanagari">आन्दोलन</span></div>
+        <div class="footer-nav">
+          <a onclick="showPage('about')">About NMF</a>
+          <a onclick="showPage('ideology')">Objectives and Ideology</a>
+          <a onclick="showPage('structure')">Organisation Structure</a>
+          <a href="https://swaadheen.blogspot.com" target="_blank">Swadhin Publication</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-label"><span class="en">Participate</span><span class="hi devanagari">भागीदारी करें</span></div>
+        <div class="footer-nav">
+          <a onclick="showPage('join')">Join NMF</a>
+          <a onclick="showPage('events')">Events</a>
+          <a onclick="showPage('donate')">Donate / Sahyog</a>
+          <a onclick="showPage('library')">Library</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-label"><span class="en">Resources</span><span class="hi devanagari">संसाधन</span></div>
+        <div class="footer-nav">
+          <a onclick="showPage('library')">Freedom Movement Texts</a>
+          <a onclick="showPage('library')">Swadhin Archive</a>
+          <a onclick="showPage('library')">Video Bank</a>
+          <a onclick="showPage('blog')">Blog</a>
+        </div>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,.08);margin-top:3rem;padding-top:2.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:2rem">
+      <div>
+        <div style="font-size:.8rem;font-weight:700;color:rgba(255,255,255,.35);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.5rem">Subscribe to the Newsletter</div>
+        <div style="display:flex;gap:.75rem;flex-wrap:wrap;">
+          <input type="email" id="nl-email-footer" placeholder="Your email address" style="padding:.75rem 1rem;border:1.5px solid rgba(255,255,255,.15);border-radius:var(--r-sm);background:rgba(255,255,255,.07);color:#fff;font-size:.87rem;outline:none;min-width:220px;"/>
+          <button class="btn btn-primary" onclick="subscribeNewsletter('footer')">Subscribe</button>
+        </div>
+        <div class="newsletter-success" id="nl-success-footer" style="text-align:left;color:#A5D6A7">Subscribed! Thank you.</div>
+      </div>
+      <div style="text-align:right"><div class="tricolor" style="width:80px;margin-left:auto;margin-bottom:.5rem"><span></span><span></span><span></span></div><div style="font-size:.72rem;color:rgba(255,255,255,.2)">Jai Hind</div></div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">Copyright 2019–2025 राष्ट्रीय आन्दोलन फ्रंट / National Movement Front. All Rights Reserved. New Delhi, India.</div>
+      <div style="font-size:.73rem;color:rgba(255,255,255,.25)">nmfindia.in · @wethenmf · swaadheen.blogspot.com</div>
+    </div>
+  </div>
+</footer>
+
+<!-- MODALS -->
+<div class="modal-bg" id="event-modal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('event-modal')">&#10005;</button>
+    <div class="modal-title" id="modal-event-title">Event Registration</div>
+    <p class="modal-sub" id="modal-event-sub">Fill in your details to register.</p>
+    <div style="background:var(--cream-mid);border-radius:var(--r-md);padding:1rem 1.25rem;margin-bottom:1.5rem" id="modal-event-info">
+      <div style="font-weight:700;font-size:.95rem;margin-bottom:.5rem" id="modal-event-name"></div>
+      <div style="font-size:.8rem;color:var(--ink-light);display:flex;gap:1.5rem;flex-wrap:wrap" id="modal-event-detail"></div>
+    </div>
+    <div id="event-form-inner">
+      <div class="form-row"><div class="form-group"><label>Full Name *</label><input type="text" id="ev-name" placeholder="Your name"/></div><div class="form-group"><label>Mobile *</label><input type="tel" id="ev-mobile" placeholder="+91"/></div></div>
+      <div class="form-group"><label>Email *</label><input type="email" id="ev-email" placeholder="email@example.com"/></div>
+      <div class="form-row"><div class="form-group"><label>State *</label><select id="ev-state"><option value="">Select State</option><option>Andhra Pradesh</option><option>Assam</option><option>Bihar</option><option>Delhi (NCT)</option><option>Gujarat</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Punjab</option><option>Rajasthan</option><option>Tamil Nadu</option><option>Uttar Pradesh</option><option>West Bengal</option></select></div><div class="form-group"><label>University / Organisation</label><input type="text" id="ev-org" placeholder="University or organisation (if any)"/></div></div>
+      <button class="btn btn-primary btn-block btn-lg" onclick="submitEventReg()">Confirm Registration</button>
+      <p class="form-note">You will receive confirmation by email within 24 hours.</p>
+    </div>
+    <div id="event-success" style="display:none;text-align:center;padding:1.5rem 0">
+      <div style="width:60px;height:60px;border-radius:50%;background:var(--green-p);border:2px solid var(--green);margin:0 auto 1rem;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></div>
+      <h3 style="color:var(--green);margin-bottom:.5rem">Registration Confirmed!</h3>
+      <p style="font-size:.85rem;color:var(--ink-mid)">Thank you. Confirmation details will be sent to your email shortly.</p>
+      <button class="btn btn-outline" style="margin-top:1.5rem" onclick="closeModal('event-modal')">Close</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-bg" id="video-modal">
+  <div class="modal-box" style="max-width:640px">
+    <button class="modal-close" onclick="closeModal('video-modal')">&#10005;</button>
+    <div style="background:var(--navy);border-radius:var(--r-md);height:220px;display:flex;align-items:center;justify-content:center;margin-bottom:1.5rem">
+      <div style="text-align:center"><div style="font-family:'Noto Sans Devanagari',sans-serif;font-size:3rem;font-weight:700;color:rgba(255,255,255,.08)">स्व</div><div style="color:rgba(255,255,255,.35);font-size:.83rem;margin-top:.5rem">Video playback available in the live website</div></div>
+    </div>
+    <h3 id="video-modal-title" style="margin-bottom:.5rem"></h3>
+    <div id="video-modal-meta" style="font-size:.78rem;color:var(--ink-pale)"></div>
+  </div>
+</div>
+
+<div class="modal-bg" id="propose-modal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('propose-modal')">&#10005;</button>
+    <div class="modal-title">Propose an Event</div>
+    <p class="modal-sub">Tell us about the programme you want to organise. NMF organisers will respond within 5 working days.</p>
+    <div class="form-group"><label>Event Title *</label><input type="text" placeholder="e.g. Campus Freedom Movement Study Circle"/></div>
+    <div class="form-row"><div class="form-group"><label>Your Name *</label><input type="text" placeholder="Full name"/></div><div class="form-group"><label>Mobile *</label><input type="tel" placeholder="+91"/></div></div>
+    <div class="form-row"><div class="form-group"><label>State *</label><input type="text" placeholder="State"/></div><div class="form-group"><label>City *</label><input type="text" placeholder="City"/></div></div>
+    <div class="form-group"><label>University / Organisation</label><input type="text" placeholder="(if applicable)"/></div>
+    <div class="form-group"><label>Proposed Date</label><input type="date"/></div>
+    <div class="form-group"><label>Brief Description</label><textarea placeholder="Describe the event and what support you need from NMF..."></textarea></div>
+    <button class="btn btn-primary btn-block" onclick="closeModal('propose-modal')">Submit Proposal</button>
+  </div>
+</div>
+
+<div class="modal-bg" id="write-modal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('write-modal')">&#10005;</button>
+    <div class="modal-title">Submit an Article</div>
+    <p class="modal-sub">We welcome contributions in Hindi, English, or Urdu — from members, scholars, and citizens. Articles should be 600–2500 words.</p>
+    <div class="form-row"><div class="form-group"><label>Your Name *</label><input type="text" placeholder="Full name"/></div><div class="form-group"><label>Email *</label><input type="email" placeholder="email@example.com"/></div></div>
+    <div class="form-group"><label>Article Title *</label><input type="text" placeholder="Proposed title"/></div>
+    <div class="form-row"><div class="form-group"><label>Category</label><select><option>Freedom Movement</option><option>Constitutional Affairs</option><option>Ganga-Jamuni Tehzeeb</option><option>Students Front</option><option>Analysis</option><option>Community Service</option></select></div><div class="form-group"><label>Language</label><select><option>Hindi</option><option>English</option><option>Urdu</option></select></div></div>
+    <div class="form-group"><label>Brief Summary *</label><textarea placeholder="200-word summary of your article..."></textarea></div>
+    <button class="btn btn-primary btn-block" onclick="closeModal('write-modal')">Submit for Review</button>
+    <p class="form-note">The editorial team responds within 10 working days. Articles may be published on the NMF blog or in Swadhin.</p>
+  </div>
+</div>
+
+<script>
+const PAGES=['home','about','ideology','structure','events','join','library','blog','donate'];
+function showPage(p){
+  PAGES.forEach(id=>{
+    const el=document.getElementById('page-'+id);
+    if(el)el.classList.toggle('active',id===p);
+    const btn=document.getElementById('nav-'+id);
+    if(btn)btn.classList.toggle('active',id===p);
+    // Update mobile menu active states
+    const mbtn=document.getElementById('mob-nav-'+id);
+    if(mbtn)mbtn.classList.toggle('active',id===p);
+  });
+  if(p==='blog')showBlogList();
+  if(p==='library'){const si=document.getElementById('lib-swadhin-info');if(si)si.style.display='none';}
+  window.scrollTo({top:0,behavior:'instant'});
+}
+function toggleMobileMenu(){
+  const l=document.getElementById('nav-links');
+  if(l.style.position==='absolute'){l.style.position='';l.style.display='';}
+  else{l.style.display='flex';l.style.flexDirection='column';l.style.position='absolute';l.style.top='66px';l.style.left='0';l.style.right='0';l.style.background='rgba(12,30,64,.98)';l.style.padding='1rem 1.5rem';l.style.borderBottom='1px solid rgba(255,255,255,.07)';}
+}
+function openModal(id){document.getElementById(id).classList.add('open');}
+function closeModal(id){document.getElementById(id).classList.remove('open');}
+document.querySelectorAll('.modal-bg').forEach(bg=>{bg.addEventListener('click',e=>{if(e.target===bg)bg.classList.remove('open');});});
+
+const EVDATA={
+  ev1:{title:'Freedom Movement Heritage Conclave',date:'May 12, 2025',time:'10:00 AM',loc:'New Delhi'},
+  ev2:{title:'Students Front Campus Organising Workshop',date:'May 20, 2025',time:'10:00 AM',loc:'Online + Multi-city'},
+  ev3:{title:'Abhivyakti Programme — Ganga-Jamuni Tehzeeb',date:'June 1, 2025',time:'5:00 PM',loc:'Delhi / Online'},
+  ev4:{title:'The Olympiad — Freedom Movement Competition',date:'June 15, 2025',time:'Online',loc:'Pan-India'},
+  ev5:{title:'Swadhin Webinar — Communalism and Democracy',date:'June 22, 2025',time:'7:00 PM IST',loc:'Online'},
+  web1:{title:'Swadhin Webinar — History and the Present',date:'May 8, 2025',time:'7:00 PM IST',loc:'Online'},
+};
+function openEventModal(id){
+  const ev=EVDATA[id]||{};
+  document.getElementById('modal-event-name').textContent=ev.title||'';
+  document.getElementById('modal-event-detail').innerHTML='<span>'+ev.date+'</span><span>'+ev.time+'</span><span>'+ev.loc+'</span>';
+  document.getElementById('event-form-inner').style.display='block';
+  document.getElementById('event-success').style.display='none';
+  openModal('event-modal');
+}
+function submitEventReg(){
+  const n=document.getElementById('ev-name').value.trim();
+  const m=document.getElementById('ev-mobile').value.trim();
+  const e=document.getElementById('ev-email').value.trim();
+  const s=document.getElementById('ev-state').value;
+  if(!n||!m||!e||!s){alert('Please fill all required fields.');return;}
+  document.getElementById('event-form-inner').style.display='none';
+  document.getElementById('event-success').style.display='block';
+}
+function filterEvents(cat,el){
+  document.querySelectorAll('.category-tag').forEach(t=>t.classList.remove('active'));
+  el.classList.add('active');
+  document.querySelectorAll('#events-list .event-card').forEach(c=>{c.style.display=cat==='all'||c.dataset.cat.includes(cat)?'':'none';});
+}
+function submitVolForm(){
+  const f=document.getElementById('v-fname').value.trim();
+  const m=document.getElementById('v-mobile').value.trim();
+  const e=document.getElementById('v-email').value.trim();
+  const s=document.getElementById('v-state').value;
+  const d=document.getElementById('v-district').value.trim();
+  if(!f||!m||!e||!s||!d){alert('Please fill all required fields (marked *).');return;}
+  const id='NMF-2025-'+Math.floor(100000+Math.random()*900000);
+  document.getElementById('vol-id-display').textContent='Registration ID: '+id;
+  document.getElementById('vol-form-wrap').style.display='none';
+  document.getElementById('vol-success').style.display='block';
+}
+function resetVolForm(){
+  document.getElementById('vol-form-wrap').style.display='block';
+  document.getElementById('vol-success').style.display='none';
+  ['v-fname','v-lname','v-mobile','v-email','v-district','v-motivation','v-univ'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  document.getElementById('v-state').value='';
+  document.querySelectorAll('.skill-chip').forEach(c=>c.classList.remove('active'));
+}
+function switchLibTab(tab,btn){
+  document.querySelectorAll('.lib-tab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('lib-docs').classList.toggle('active',tab!=='videos'&&tab!=='swadhin');
+  document.getElementById('lib-videos').classList.toggle('active',tab==='videos');
+  document.getElementById('lib-swadhin-info').style.display=tab==='swadhin'?'block':'none';
+  if(tab!=='videos'&&tab!=='swadhin'){
+    const cards=document.querySelectorAll('#docs-grid .card');
+    let count=0;
+    cards.forEach(c=>{const show=tab==='docs'||c.dataset.cat===tab;c.style.display=show?'':'none';if(show)count++;});
+    document.getElementById('doc-count').textContent=count;
+  }
+}
+function filterDocs(q){
+  const cards=document.querySelectorAll('#docs-grid .card');let c=0;q=q.toLowerCase();
+  cards.forEach(card=>{const show=card.textContent.toLowerCase().includes(q);card.style.display=show?'':'none';if(show)c++;});
+  document.getElementById('doc-count').textContent=c;
+}
+function openVideoModal(title,dur){
+  document.getElementById('video-modal-title').textContent=title;
+  document.getElementById('video-modal-meta').textContent='Duration: '+dur;
+  openModal('video-modal');
+}
+const ARTICLES={
+  article1:{title:"Why the Freedom Movement's Legacy Is Not Just History — It Is the Crisis of the Present",meta:"Freedom Movement · April 10, 2025 · 10 min read · NMF Editorial",body:`<p>Popular consciousness is shaped by history. This is not a historian's observation — it is a political fact. The stories that a society tells about its past determine what it believes is possible in its present.</p><p>Today, India's founding history — the history of the freedom movement — is being systematically distorted. The men and women who built this republic, who fought for it and died for it, are being reduced to pawns in a present-day communal calculus. Gandhi is being erased, Nehru is being caricatured, Patel is being co-opted, and Ambedkar is being instrumentalised.</p><h3>What the Freedom Movement Actually Was</h3><p>The freedom movement was not a simple anti-colonial struggle. It was a moral and social revolution. Gandhi brought together mainstream politics and seva — service. He built an army of volunteers who worked against untouchability and communalism simultaneously, mobilising common people not just for independence but for a vision of what independent India would be.</p><blockquote><p>"No legacy, especially of long-standing movements, generally lasts forever. It tends to weaken and become irrelevant if it is not continuously strengthened and extended according to changing circumstances." — Bipin Chandra</p></blockquote><h3>Why NMF Exists</h3><p>This is why the National Movement Front was founded. Not to conduct seminars about history, but to revive the living tradition of cadre-based, community-rooted, values-driven civic engagement that the freedom movement represented. To give new energy to an inheritance that belongs to every Indian citizen — not to any party, caste, or religion.</p><p>The crisis of the present is, at its root, a crisis of democratic culture. And the answer to that crisis lies in recovering the tradition that created this democracy in the first place.</p>`},
+  article2:{title:"Ganga-Jamuni Tehzeeb — India's Composite Culture as Political Programme",meta:"Ideology · April 3, 2025 · 7 min read · NMF Editorial",body:`<p>The Ganga-Jamuni tehzeeb — the syncretic culture of the Indian subcontinent that blends Hindu and Muslim traditions into a seamless whole — is not a relic of nostalgia. It is not a romantic memory of some pre-modern golden age. It is a living, breathing reality in the daily lives of ordinary Indians, and it is the most powerful answer to communalism that has ever existed on this subcontinent.</p><h3>What the Tehzeeb Actually Means</h3><p>The Ganga-Jamuni tehzeeb is not merely about cultural mixing. It is about a civilisational model — the idea that diversity is not a problem to be managed but a strength to be celebrated. It is about the fact that India's greatest contributions to human civilisation have come precisely from the contact between different traditions.</p><blockquote><p>The freedom movement was built by Hindus, Muslims, Sikhs, Christians, and people of every background. That was not incidental to the freedom movement — that was the freedom movement.</p></blockquote><h3>Why This Is a Political Programme</h3><p>NMF's commitment to the Ganga-Jamuni tehzeeb is not sentimental. It is strategic. Because the communal forces that seek to divide India know exactly what they are attacking. They are attacking the foundations of the republic. Our job is to defend those foundations — not with abstract proclamations, but with the concrete, living, daily practice of India's composite culture.</p>`},
+  article3:{title:"Building Democratic Consciousness on Campus — NMF Students Front at 33 Universities",meta:"Students Front · March 28, 2025 · 6 min read · NMF Students Front",body:`<p>The National Movement Students Front is now active in 33 universities across India. What does this mean in practice? What does it look like to try to build democratic consciousness on a campus in 2025?</p><h3>The Study Circle Model</h3><p>The core of the Students Front's work is the study circle. Not a lecture, not a social media campaign, not a protest — a study circle. A group of students who meet regularly, read together, discuss together, and gradually develop a shared understanding of where India came from and where it is going.</p><p>The reading material is the freedom movement itself — Gandhi's Hind Swaraj, Nehru's Discovery of India, Ambedkar's speeches and writings, the Constituent Assembly debates. Primary sources, not textbook summaries.</p><blockquote><p>"When we first started reading the Constituent Assembly debates together," one Students Front organiser from Lucknow told us, "students who had grown up thinking of the Constitution as a boring legal document suddenly started to see it as the most radical political text they had ever read."</p></blockquote><h3>The Challenge</h3><p>The challenge is real. Young people in 2025 are being pulled in many directions — by social media, by competitive examinations, by economic anxiety. The idea that reading history is urgent, is a hard sell. But NMF's experience across 33 universities is that once young people engage with the actual material — once they read what Gandhi actually said, what Ambedkar actually argued — the material sells itself.</p>`},
+  article4:{title:"The Custodian Model — Why NMF Does Not Have a President",meta:"Analysis · March 20, 2025 · 8 min read · Prof. Saurabh Bajpai",body:`<p>Most political organisations have a president, a chairman, a supreme leader. The National Movement Front has Custodians. This is not a semantic choice. It reflects a fundamental position on power, heritage, and accountability.</p><h3>The Problem with Presidents</h3><p>The presidential model of leadership creates a structural incentive for personalisation. The organisation becomes identified with the leader, the leader's decisions become the organisation's doctrine, and the organisation's survival becomes identified with the leader's survival. This is how movements become cults, and how cults become authoritarian.</p><blockquote><p>Gandhi himself was deeply suspicious of personality cults. He tried repeatedly — not always successfully — to prevent the independence movement from becoming a movement about Gandhi. His instinct was right.</p></blockquote><h3>What Custodianship Means</h3><p>A Custodian does not own what they steward. A museum curator does not own the paintings — they are responsible for keeping them safe, for making them accessible, for passing them on in better condition than they received them. This is exactly NMF's relationship to the legacy of the freedom movement.</p><p>We did not create this tradition. We received it. Our job is to give it new energy, make it relevant to the present, and pass it on to the next generation. That is what a Custodian does. That is why we have no presidents.</p>`}
+};
+function openArticle(id){
+  const a=ARTICLES[id];if(!a)return;
+  document.getElementById('article-content').innerHTML='<div style="padding-bottom:2rem;margin-bottom:2rem;border-bottom:1px solid var(--border-l)"><span class="label label-saffron" style="margin-bottom:1rem;display:inline-block">'+a.meta.split('·')[0].trim()+'</span><div class="article-title">'+a.title+'</div><div style="font-size:.78rem;color:var(--ink-pale);margin-top:.75rem">'+a.meta+'</div></div><div class="article-body">'+a.body+'</div>';
+  document.getElementById('blog-list-section').style.display='none';
+  document.getElementById('article-section').style.display='block';
+  window.scrollTo({top:0,behavior:'instant'});
+}
+function closeArticle(){document.getElementById('blog-list-section').style.display='block';document.getElementById('article-section').style.display='none';}
+function showBlogList(){document.getElementById('blog-list-section').style.display='block';document.getElementById('article-section').style.display='none';}
+
+let selectedAmount=500;
+function selectAmount(amt,btn){selectedAmount=amt;document.getElementById('custom-amount').value='';document.querySelectorAll('.amount-btn').forEach(b=>b.classList.remove('selected'));btn.classList.add('selected');}
+function customAmountInput(){document.querySelectorAll('.amount-btn').forEach(b=>b.classList.remove('selected'));selectedAmount=parseInt(document.getElementById('custom-amount').value)||0;}
+function setFreq(btn){btn.parentElement.querySelectorAll('.pay-method').forEach(b=>b.classList.remove('active'));btn.classList.add('active');}
+function setPayMethod(btn){btn.parentElement.querySelectorAll('.pay-method').forEach(b=>b.classList.remove('active'));btn.classList.add('active');}
+function submitDonation(){
+  const n=document.getElementById('d-name').value.trim();
+  const e=document.getElementById('d-email').value.trim();
+  const ca=document.getElementById('custom-amount').value;
+  const amt=ca?parseInt(ca):selectedAmount;
+  if(!n||!e){alert('Please fill in your name and email.');return;}
+  if(!amt||amt<1){alert('Please select or enter a valid donation amount.');return;}
+  const rid='NMF-DON-'+Date.now().toString().slice(-8);
+  document.getElementById('donate-receipt-content').innerHTML='<div style="display:flex;flex-direction:column;gap:.4rem"><div><strong>Receipt ID:</strong> '+rid+'</div><div><strong>Name:</strong> '+n+'</div><div><strong>Amount:</strong> Rs. '+amt.toLocaleString('en-IN')+'</div><div><strong>Date:</strong> '+new Date().toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'})+'</div></div>';
+  document.getElementById('donate-form-wrap').style.display='none';
+  document.getElementById('donate-success').style.display='block';
+}
+function resetDonation(){document.getElementById('donate-form-wrap').style.display='block';document.getElementById('donate-success').style.display='none';['d-name','d-email','d-phone','d-message'].forEach(id=>{document.getElementById(id).value='';});document.getElementById('custom-amount').value='';}
+
+function subscribeNewsletter(id){
+  const input=document.getElementById('nl-email-'+id);
+  const success=document.getElementById('nl-success-'+id);
+  if(!input||!input.value.includes('@')){alert('Please enter a valid email address.');return;}
+  const form=document.getElementById('nl-form-'+id);
+  if(form)form.style.display='none';
+  if(success)success.style.display='block';
+}
+
+// ── LANGUAGE TOGGLE ──────────────────────────────────────────
+function setLang(lang) {
+  document.body.classList.toggle('lang-hi', lang === 'hi');
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    const t = btn.textContent.trim();
+    btn.classList.toggle('active', (lang === 'en' && t === 'EN') || (lang === 'hi' && t === 'हि'));
+  });
+  localStorage.setItem('nmf-lang', lang);
+}
+// Restore saved language preference
+(function() {
+  const saved = localStorage.getItem('nmf-lang');
+  if (saved === 'hi') {
+    document.body.classList.add('lang-hi');
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.textContent.trim() === 'हि');
+    });
+  }
+})();
+
+window.addEventListener('scroll',()=>{document.getElementById('navbar').style.boxShadow=window.scrollY>10?'0 4px 24px rgba(0,0,0,.25)':'';});
+</script>
+</body>
+</html>
