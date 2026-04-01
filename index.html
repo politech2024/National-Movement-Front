@@ -1456,75 +1456,51 @@ body.lang-hi .hi-grid { display:grid !important; }
 
 <script>
 const PAGES=['home','about','ideology','structure','events','join','library','blog','donate'];
+
 function showPage(p){
   PAGES.forEach(function(id){
     var el=document.getElementById('page-'+id);
-    if(el)el.classList.toggle('active',id===p);
+    if(el) el.classList.toggle('active', id===p);
     var btn=document.getElementById('nav-'+id);
-    if(btn)btn.classList.toggle('active',id===p);
+    if(btn) btn.classList.toggle('active', id===p);
     var mbtn=document.getElementById('mob-nav-'+id);
-    if(mbtn)mbtn.classList.toggle('active',id===p);
+    if(mbtn) mbtn.classList.toggle('active', id===p);
   });
-  if(p==='blog')showBlogList();
-  if(p==='library'){var si=document.getElementById('lib-swadhin-info');if(si)si.style.display='none';}
-  window.scrollTo({top:0,behavior:'instant'});
-});
-  if(p==='blog')showBlogList();
-  if(p==='library'){const si=document.getElementById('lib-swadhin-info');if(si)si.style.display='none';}
-  window.scrollTo({top:0,behavior:'instant'});
+  if(p==='blog') showBlogList();
+  if(p==='library'){ var si=document.getElementById('lib-swadhin-info'); if(si) si.style.display='none'; }
+  window.scrollTo({top:0, behavior:'instant'});
 }
+
 function openMobileMenu(){
   var menu=document.getElementById('mobile-menu');
   var btn=document.getElementById('hamburger-btn');
-  if(!menu){console.warn('mobile-menu not found');return;}
+  if(!menu) return;
+  menu.style.display='flex';
   menu.classList.add('open');
-  if(btn)btn.classList.add('open');
+  if(btn) btn.classList.add('open');
   document.body.style.overflow='hidden';
 }
+
 function closeMobileMenu(){
   var menu=document.getElementById('mobile-menu');
   var btn=document.getElementById('hamburger-btn');
-  if(!menu)return;
+  if(!menu) return;
   menu.classList.remove('open');
-  if(btn)btn.classList.remove('open');
+  menu.style.display='none';
+  if(btn) btn.classList.remove('open');
   document.body.style.overflow='';
 }
+
 function toggleMobileMenu(){
   var menu=document.getElementById('mobile-menu');
-  if(!menu)return;
-  if(menu.classList.contains('open')){closeMobileMenu();}else{openMobileMenu();}
+  if(!menu) return;
+  if(menu.classList.contains('open')){ closeMobileMenu(); } else { openMobileMenu(); }
 }
-  else{l.style.display='flex';l.style.flexDirection='column';l.style.position='absolute';l.style.top='66px';l.style.left='0';l.style.right='0';l.style.background='rgba(12,30,64,.98)';l.style.padding='1rem 1.5rem';l.style.borderBottom='1px solid rgba(255,255,255,.07)';}
-}
-function openModal(id){document.getElementById(id).classList.add('open');}
-function closeModal(id){document.getElementById(id).classList.remove('open');}
-document.querySelectorAll('.modal-bg').forEach(bg=>{bg.addEventListener('click',e=>{if(e.target===bg)bg.classList.remove('open');});});
 
-const EVDATA={
-  ev1:{title:'Freedom Movement Heritage Conclave',date:'May 12, 2025',time:'10:00 AM',loc:'New Delhi'},
-  ev2:{title:'Students Front Campus Organising Workshop',date:'May 20, 2025',time:'10:00 AM',loc:'Online + Multi-city'},
-  ev3:{title:'Abhivyakti Programme — Ganga-Jamuni Tehzeeb',date:'June 1, 2025',time:'5:00 PM',loc:'Delhi / Online'},
-  ev4:{title:'The Olympiad — Freedom Movement Competition',date:'June 15, 2025',time:'Online',loc:'Pan-India'},
-  ev5:{title:'Swadhin Webinar — Communalism and Democracy',date:'June 22, 2025',time:'7:00 PM IST',loc:'Online'},
-  web1:{title:'Swadhin Webinar — History and the Present',date:'May 8, 2025',time:'7:00 PM IST',loc:'Online'},
-};
-function openEventModal(id){
-  const ev=EVDATA[id]||{};
-  document.getElementById('modal-event-name').textContent=ev.title||'';
-  document.getElementById('modal-event-detail').innerHTML='<span>'+ev.date+'</span><span>'+ev.time+'</span><span>'+ev.loc+'</span>';
-  document.getElementById('event-form-inner').style.display='block';
-  document.getElementById('event-success').style.display='none';
-  openModal('event-modal');
+function toggleMobileMenuNav(){
+  toggleMobileMenu();
 }
-function submitEventReg(){
-  const n=document.getElementById('ev-name').value.trim();
-  const m=document.getElementById('ev-mobile').value.trim();
-  const e=document.getElementById('ev-email').value.trim();
-  const s=document.getElementById('ev-state').value;
-  if(!n||!m||!e||!s){alert('Please fill all required fields.');return;}
-  document.getElementById('event-form-inner').style.display='none';
-  document.getElementById('event-success').style.display='block';
-}
+
 function filterEvents(cat,el){
   document.querySelectorAll('.category-tag').forEach(t=>t.classList.remove('active'));
   el.classList.add('active');
@@ -1637,6 +1613,7 @@ function setLang(lang) {
 })();
 
 window.addEventListener('scroll',()=>{document.getElementById('navbar').style.boxShadow=window.scrollY>10?'0 4px 24px rgba(0,0,0,.25)':'';});
+
 </script>
 
 <!-- MOBILE MENU OVERLAY -->
